@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agency Portfolio Guide 2025 — Build. Show. Win.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ── TOKENS ─────────────────────────────────────────── */
+:root {
+  --bg: #06060f;
+  --bg-2: #0d0d1a;
+  --purple: #7c3aed;
+  --purple-light: #a78bfa;
+  --cyan: #06b6d4;
+  --blue: #3b82f6;
+  --green: #10b981;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: rgba(255,255,255,0.07);
+  --grad: linear-gradient(135deg, #a78bfa, #06b6d4);
+  --grad-v: linear-gradient(180deg, #7c3aed22, transparent);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.65; }
+
+/* ── NAV ─────────────────────────────────────────────── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(6,6,15,0.88);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 2rem;
+  display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;
+}
+.nav-brand { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.95rem; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; white-space: nowrap; }
+.nav-links { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.75rem; font-weight: 500; padding: 0.3rem 0.6rem; border-radius: 6px; transition: all 0.2s; }
+.nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+
+/* ── LAYOUT ──────────────────────────────────────────── */
+.page { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+section { padding: 4rem 0; border-top: 1px solid var(--border); }
+section:first-of-type { border-top: none; }
+.divider { height: 1px; background: linear-gradient(90deg, transparent, var(--purple), var(--cyan), transparent); margin: 2.5rem 0; opacity: 0.4; }
+
+/* ── HERO ────────────────────────────────────────────── */
+.hero { padding: 5rem 0 4rem; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content:''; position:absolute; inset:0; background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(124,58,237,0.18), transparent); pointer-events:none; }
+.hero-eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); margin-bottom: 1rem; }
+.hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; line-height: 1.15; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem; }
+.hero-sub { font-size: 1.1rem; color: var(--text-muted); max-width: 620px; margin: 0 auto 2rem; }
+.hero-stats { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
+.hero-stat { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 10px; padding: 0.75rem 1.25rem; text-align: center; }
+.hero-stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero-stat-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* ── SECTION HEADER ──────────────────────────────────── */
+.section-header { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 2.5rem; }
+.section-number { font-size: 3.5rem; font-weight: 900; color: rgba(124,58,237,0.18); line-height: 1; font-family: 'Space Grotesk', sans-serif; user-select: none; flex-shrink: 0; }
+.section-title { font-family: 'Space Grotesk', sans-serif; font-size: 1.8rem; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1.2; }
+.section-sub { font-size: 0.9rem; color: var(--text-muted); margin-top: 0.4rem; }
+
+/* ── CARD ────────────────────────────────────────────── */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  padding: 1.5rem;
+}
+.card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 0.6rem; }
+.card h4 { font-size: 0.85rem; font-weight: 600; color: var(--purple-light); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.card p { color: var(--text-muted); font-size: 0.875rem; }
+.card ul, .card ol { color: var(--text-muted); font-size: 0.875rem; padding-left: 1.2rem; }
+.card ul li, .card ol li { margin-bottom: 0.35rem; }
+.card-accent { border-left: 3px solid var(--purple); }
+.card-cyan { border-left: 3px solid var(--cyan); }
+.card-green { border-left: 3px solid var(--green); }
+
+/* ── GRIDS ───────────────────────────────────────────── */
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; }
+
+/* ── BADGE ───────────────────────────────────────────── */
+.badge { display: inline-block; font-size: 0.68rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.07em; }
+.badge-green  { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); }
+.badge-amber  { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.3); }
+.badge-red    { background: rgba(239,68,68,0.15);  color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
+.badge-purple { background: rgba(124,58,237,0.18); color: #a78bfa; border: 1px solid rgba(124,58,237,0.35); }
+.badge-blue   { background: rgba(59,130,246,0.15); color: #93c5fd; border: 1px solid rgba(59,130,246,0.3); }
+.badge-cyan   { background: rgba(6,182,212,0.15);  color: #67e8f9; border: 1px solid rgba(6,182,212,0.3); }
+
+/* ── TREND METER ─────────────────────────────────────── */
+.meter { background: rgba(255,255,255,0.07); border-radius: 999px; height: 7px; overflow: hidden; margin: 0.5rem 0; }
+.meter-fill { height: 7px; border-radius: 999px; background: linear-gradient(90deg, var(--purple), var(--cyan)); transition: width 0.3s; }
+.meter-label { display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--text-muted); }
+
+/* ── CALLOUT ─────────────────────────────────────────── */
+.callout { border-radius: 0 10px 10px 0; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+.callout strong { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.3rem; }
+.callout p, .callout ul { font-size: 0.875rem; }
+.callout ul { padding-left: 1.1rem; margin-top: 0.35rem; }
+.callout li { margin-bottom: 0.25rem; }
+.callout-tip  { border-left: 3px solid var(--cyan);   background: rgba(6,182,212,0.07);   color: #a5f3fc; }
+.callout-tip strong  { color: var(--cyan); }
+.callout-warn { border-left: 3px solid var(--amber);  background: rgba(245,158,11,0.07);  color: #fde68a; }
+.callout-warn strong { color: var(--amber); }
+.callout-stat { border-left: 3px solid var(--purple); background: rgba(124,58,237,0.08); color: var(--purple-light); }
+.callout-stat strong { color: var(--purple-light); }
+.callout-pro  { border-left: 3px solid var(--green);  background: rgba(16,185,129,0.07);  color: #6ee7b7; }
+.callout-pro strong  { color: var(--green); }
+
+/* ── TIMELINE ────────────────────────────────────────── */
+.timeline { border-left: 2px solid rgba(124,58,237,0.3); padding-left: 1.75rem; }
+.timeline-item { position: relative; margin-bottom: 1.75rem; }
+.timeline-item::before { content:''; position:absolute; left:-2.12rem; top:0.3rem; width:11px; height:11px; border-radius:50%; background: var(--grad); box-shadow: 0 0 8px rgba(124,58,237,0.6); }
+.timeline-item h4 { font-size: 0.9rem; font-weight: 600; color: var(--text); margin-bottom: 0.25rem; }
+.timeline-item p { font-size: 0.82rem; color: var(--text-muted); }
+
+/* ── TABLE ───────────────────────────────────────────── */
+.table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.data-table th { background: rgba(124,58,237,0.18); padding: 0.7rem 1rem; text-align: left; color: var(--purple-light); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid var(--border); }
+.data-table td { padding: 0.65rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.04); color: var(--text-muted); vertical-align: top; }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
+.data-table tr:hover td { background: rgba(124,58,237,0.07); }
+.phase-row td { background: rgba(124,58,237,0.12) !important; color: var(--purple-light); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; }
+
+/* ── STEP CARD ───────────────────────────────────────── */
+.steps { counter-reset: step; display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.75rem; }
+.step { display: flex; gap: 1rem; align-items: flex-start; background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 1rem; }
+.step-num { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--grad); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; color: #fff; }
+.step-content { flex: 1; }
+.step-content strong { display: block; font-size: 0.875rem; color: var(--text); margin-bottom: 0.2rem; }
+.step-content p, .step-content span { font-size: 0.82rem; color: var(--text-muted); }
+
+/* ── STAT BIG ────────────────────────────────────────── */
+.stat-big { text-align: center; padding: 1.5rem 1rem; }
+.stat-big .num { font-family: 'Space Grotesk', sans-serif; font-size: 2.4rem; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.stat-big .label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.3rem; line-height: 1.4; }
+
+/* ── FUNNEL ──────────────────────────────────────────── */
+.funnel { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 1.5rem 0; }
+.funnel-step { border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.85); padding: 0.55rem; text-align: center; }
+
+/* ── PLATFORM ROW ────────────────────────────────────── */
+.platform-row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0.6rem 0; }
+.platform { font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 6px; background: rgba(255,255,255,0.06); color: var(--text-muted); }
+
+/* ── MISC ────────────────────────────────────────────── */
+.text-grad { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.text-muted { color: var(--text-muted); }
+.small { font-size: 0.8rem; }
+.footnote { font-size: 0.72rem; color: rgba(148,163,184,0.6); margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+h2.inline-grad { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.75rem; }
+p.body { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.75rem; }
+footer { text-align: center; padding: 2.5rem 1.5rem; color: var(--text-muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
+footer span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-brand">AI Agency Portfolio Guide</span>
+  <div class="nav-links">
+    <a href="#exec">01 Summary</a>
+    <a href="#trends">02 Trends</a>
+    <a href="#competition">03 Competition</a>
+    <a href="#content">04 Content Ideas</a>
+    <a href="#approach">05 Approach</a>
+    <a href="#pricing">05B Pricing</a>
+    <a href="#outreach">05C Outreach</a>
+    <a href="#blueprint">06 Blueprint</a>
+    <a href="#calendar">07 Calendar</a>
+    <a href="#tools">08 Tools</a>
+    <a href="#kpis">09 KPIs</a>
+    <a href="#checklist">10 Checklist</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="page">
+<header class="hero">
+  <p class="hero-eyebrow">2025 Edition — Premium Practitioner Guide</p>
+  <h1>Build the AI Agency Portfolio<br>That Wins Enterprise Clients</h1>
+  <p class="hero-sub">A practitioner's playbook covering viral content trends, competitive teardowns, 10 portfolio templates, and a 90-day execution plan — built specifically for new AI agencies.</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-num">$184B</div><div class="hero-stat-label">Global AI Market 2024 (est.)</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">74%</div><div class="hero-stat-label">Marketers Using AI Tools</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">4,200+</div><div class="hero-stat-label">New AI Agencies 2023–24 (est.)</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">3×</div><div class="hero-stat-label">Conversion Lift with Case Studies (est.)</div></div>
+  </div>
+</header>
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 1: EXECUTIVE SUMMARY                          -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="exec">
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <div>
+      <div class="section-title">Executive Summary</div>
+      <div class="section-sub">The state of the AI Agency market and the #1 differentiator that separates winners from noise</div>
+    </div>
+  </div>
+
+  <p class="body">The AI services market crossed $184B in 2024 and is projected to reach $826B by 2030. That sounds like a gold rush — and it is. But gold rushes also attract thousands of undifferentiated prospectors. More than 4,200 new AI-focused agencies launched in 2023–2024 alone, creating a paradox: massive demand exists, but so does massive noise. In this environment, your portfolio is not a nice-to-have. It is your entire competitive moat.</p>
+  <p class="body">Business owners who want AI help are not technical. They cannot evaluate your prompt engineering skill by reading your LinkedIn headline. They evaluate you by what they <em>see you produce</em>. This means your portfolio has to work as a silent salesperson — demonstrating competence, specificity, and measurable ROI before a single call is booked.</p>
+  <p class="body">The agencies winning right now share three properties: they speak a vertical's language fluently, they show results in numbers not adjectives, and they publish content that educates without overwhelming. This guide gives you the system to do all three from scratch.</p>
+
+  <div class="grid-4" style="margin: 2rem 0;">
+    <div class="card stat-big"><div class="num">$826B</div><div class="label">Projected AI market by 2030<br><span class="small">Grand View Research (est.)</span></div></div>
+    <div class="card stat-big"><div class="num">40–70%</div><div class="label">Cost reduction vs. traditional content production (est.)</div></div>
+    <div class="card stat-big"><div class="num">$15K–$85K</div><div class="label">Average AI agency project value (est., Clutch.co range)</div></div>
+    <div class="card stat-big"><div class="num">5 hrs</div><div class="label">Average weekly time saved per team member using AI tools (HubSpot 2024)</div></div>
+  </div>
+
+  <h2 class="inline-grad">The Credibility Gap Problem</h2>
+  <p class="body">Every new agency faces the same catch-22: you need clients to build a portfolio, but you need a portfolio to get clients. This is the credibility gap. The three most effective ways to close it are:</p>
+
+  <div class="grid-2">
+    <div class="card card-accent">
+      <h3>Strategy 1 — Spec Work Done Right</h3>
+      <p>Pick three real businesses in your target niche (a local law firm, an e-commerce brand, a SaaS startup) and build AI deliverables for them without asking permission. Rebrand them as "concept projects" in your portfolio. You get real, niche-specific work samples. They get a free audit they didn't ask for — if the work is good enough, reach out. This converts surprisingly often.</p>
+      <div class="callout callout-tip" style="margin-top:1rem;"><strong>Pro Tip</strong><p>Choose businesses with public pain points — low review scores, slow response times, generic copy. Your spec work should solve a visible problem, not a theoretical one.</p></div>
+    </div>
+    <div class="card card-accent">
+      <h3>Strategy 2 — Free Discovery Audits</h3>
+      <p>Offer a "Free AI Readiness Audit" to 10 businesses in your niche. Deliver a 3-page PDF with specific, actionable findings. Even if they don't hire you, ask permission to publish a case study anonymously. You now have 10 real business analyses in your portfolio. This also trains you to spot patterns in what specific verticals actually need from AI.</p>
+      <div class="callout callout-warn" style="margin-top:1rem;"><strong>Caution</strong><p>Don't make the audit generic. A real estate agency and a law firm have completely different pain points. Your audit template should have a fixed structure but variable content.</p></div>
+    </div>
+    <div class="card card-cyan">
+      <h3>Strategy 3 — Publish Before You Pitch</h3>
+      <p>Most agencies wait until they have clients before creating content. Flip this. Write and publish a "State of AI in [Your Niche] 2025" report before you have a single client. Build a workflow automation diagram. Record a 2-minute demo of an AI agent completing a task relevant to your target vertical. These become your portfolio AND your inbound marketing simultaneously.</p>
+    </div>
+    <div class="card card-cyan">
+      <h3>Strategy 4 — The Personal Brand Shortcut</h3>
+      <p>The fastest path to agency credibility in 2024–2025 is a strong personal brand on LinkedIn. Post daily about AI tools, trends, and workflows relevant to your niche for 60 days. Document everything. By day 60, you will have more credibility than most agencies with websites — because you've shown your thinking process, not just your outputs. Your LinkedIn profile becomes your portfolio.</p>
+    </div>
+  </div>
+
+  <div class="callout callout-stat" style="margin-top:1.5rem;">
+    <strong>Market Insight</strong>
+    <p>74% of marketers actively use AI tools in 2024 (HubSpot State of Marketing). This means your potential clients are already experimenting — they're not skeptics, they're buyers looking for someone to do it better and faster than they can themselves. You're not selling AI adoption; you're selling implementation expertise and time savings.*</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2 class="inline-grad">Why Portfolio Quality is the #1 Differentiator</h2>
+  <p class="body">In a market where anyone can claim "AI expertise," portfolio quality acts as the only verifiable signal of competence. Consider what a potential client sees in a typical 30-second website visit:</p>
+  <div class="grid-3">
+    <div class="card"><h4>What They See First</h4><p>Your headline, hero image, and the first visual example of work. If these three don't immediately communicate your niche and output quality, you've lost 70% of visitors in under 15 seconds.</p></div>
+    <div class="card"><h4>What Builds Trust</h4><p>Specific metrics ("reduced content production cost by 63% for a 200-SKU e-commerce brand") and named-or-described clients. Specificity is the antidote to skepticism. Vague claims destroy trust; precise claims build it.</p></div>
+    <div class="card"><h4>What Triggers Outreach</h4><p>A piece of portfolio work that looks exactly like something the viewer needs. Industry-specific demos, tools, or case studies that speak directly to their problem. The more niche your portfolio, the higher your conversion rate.</p></div>
+  </div>
+  <p class="footnote">* All statistics marked with (est.) are industry estimates for reference only. Verify against the latest primary research before citing externally.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 2: VIRAL AI MARKETING TRENDS                  -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="trends">
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <div>
+      <div class="section-title">Viral AI Marketing Trends</div>
+      <div class="section-sub">8 content formats dominating the AI space — with trend strength analysis and the psychology behind why each one works</div>
+    </div>
+  </div>
+
+  <p class="body">These aren't trends in the abstract "AI is growing" sense. These are specific, replicable content formats that are generating views, followers, and inbound leads for AI agencies right now. Each one is analyzed by psychological mechanism, trend velocity, and your entry strategy as a new agency.</p>
+
+  <!-- TREND 1 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">⚡ Trend 1 — Before/After Transformation Videos</h3>
+      <span class="badge badge-red">Explosive Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">A split-screen or sequential video showing a manual, tedious business process on the left — then the same process automated with AI on the right. The "aha" moment is instant and universal.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">92%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:92%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Before/after content triggers the contrast effect — our brains are hardwired to notice change. It requires zero prior knowledge from the viewer and delivers the value proposition in under 10 seconds. The emotional arc is frustration (recognizing the manual process) → relief (seeing it automated). This mirrors exactly what your potential client feels daily.</p>
+      </div>
+      <div>
+        <h4>Your Entry Strategy</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>Record a screen capture of manually copying data between two tools (e.g., form submission → CRM entry)</li>
+          <li>Then record the same task running automatically via Make.com or Zapier</li>
+          <li>Add a timer overlay showing time saved. Export as a 60-second vertical video for LinkedIn + TikTok</li>
+          <li>Cost: $0. Time: 90 minutes. Impact: high</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row" style="margin-top:0.75rem;"><span>Best Platforms:</span>&nbsp;<span class="platform">LinkedIn</span><span class="platform">YouTube Shorts</span><span class="platform">TikTok</span><span class="platform">Instagram Reels</span></div>
+    <div class="callout callout-warn"><strong>Don't Do This</strong><p>Don't show generic demos (e.g., "ChatGPT writes an email"). Show a specific business workflow — "I automated invoice follow-up for a 3-person accounting firm and saved them 4 hours a week." Specificity is the difference between 200 views and 20,000.</p></div>
+  </div>
+
+  <!-- TREND 2 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">🚀 Trend 2 — "I Built X in Y Minutes" Content</h3>
+      <span class="badge badge-red">Explosive Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Speed-showcase content: building a complete deliverable — a chatbot, a landing page, a data pipeline, an email sequence — in a compressed, real-time or time-lapsed video. The title is the hook.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">89%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:89%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">This format exploits two powerful cognitive triggers simultaneously: FOMO (the viewer fears they're losing competitive ground by not using AI) and social proof of speed (watching someone build in 20 minutes what would take a team 3 days recalibrates what's possible). It's inherently shareable because it surprises people.</p>
+      </div>
+      <div>
+        <h4>Your Entry Strategy</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>Title formula: "I built a [specific deliverable] for a [specific industry] in [time] using [tool]"</li>
+          <li>Example: "I built a lead qualification chatbot for a real estate agency in 23 minutes"</li>
+          <li>Use OBS or Loom for screen recording. Speed up boring config sections 4–8×</li>
+          <li>Always end with a brief "results or next steps" — don't just show the build</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">YouTube</span><span class="platform">LinkedIn</span><span class="platform">TikTok</span></div>
+    <div class="callout callout-tip"><strong>Pro Tip</strong><p>The actual time doesn't have to be impressive — "I built X in 4 hours" still works if the X is substantial enough. The key is showing the gap between AI-assisted and manual production time. Include a text overlay showing "Traditional approach: 3 weeks / With AI: 4 hours."</p></div>
+  </div>
+
+  <!-- TREND 3 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">📊 Trend 3 — ROI Calculators & Cost-Savings Visualizers</h3>
+      <span class="badge badge-amber">High Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Interactive web tools that let a potential client input their own numbers (team size, hourly rate, hours spent on task X) and instantly see their projected savings from AI automation. The most powerful lead magnet in the AI agency space.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">85%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:85%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Personalization at scale. A generic "AI saves businesses 40% on content costs" claim is easy to dismiss. But "based on your inputs, your team would save $4,320/month and 47 hours" is impossible to ignore — because it's about them specifically. The act of filling in the calculator also creates commitment: the user has invested effort, making them more likely to book a call.</p>
+      </div>
+      <div>
+        <h4>Your Entry Strategy</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>Build a simple HTML/JS calculator (no backend needed) on your portfolio site</li>
+          <li>Gate the results behind an email capture for lead generation</li>
+          <li>Or go fully open — no gate, but add a "Get a free implementation plan" CTA after results</li>
+          <li>Share screenshots of typical calculator outputs as LinkedIn posts ("A 10-person team spending 3hrs/week on reports could save $86,400/year")</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">Portfolio Website</span><span class="platform">LinkedIn (shared as screenshot)</span></div>
+    <div class="callout callout-pro"><strong>Pro Move</strong><p>Build niche-specific calculators. "Real Estate Agency AI Savings Calculator" will outperform a generic version 10:1 in relevant audiences. The URL alone acts as a targeted keyword for SEO.</p></div>
+  </div>
+
+  <!-- TREND 4 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">🤖 Trend 4 — AI Agent Demos (Live Autonomous Task Completion)</h3>
+      <span class="badge badge-red">Explosive Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Screen recordings of an AI agent autonomously completing a multi-step business task: researching leads, drafting outreach emails, updating a CRM, booking meetings — without human intervention. This is the "future of work" made visible.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">94%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:94%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Novelty drives attention, and most business owners have never seen an AI agent work autonomously. The "wow factor" alone generates shares. Beyond novelty, it addresses the core anxiety of expensive human labor — watching AI complete a task that would take a full-time employee creates an immediate "I need this" reaction. Fear of missing out on a competitive advantage is among the strongest B2B buying triggers.</p>
+      </div>
+      <div>
+        <h4>Your Entry Strategy</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>Use tools: Claude Computer Use, Operator (OpenAI), AutoGPT, or n8n AI agents</li>
+          <li>Demo task idea: "AI agent researches 20 leads, extracts contact info, writes personalized outreach emails, and drafts them in Gmail — all while I watch"</li>
+          <li>Narrate in real-time or add text overlays explaining what's happening</li>
+          <li>Keep under 4 minutes. No fluff — every second should show progress</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">LinkedIn</span><span class="platform">YouTube</span><span class="platform">Twitter/X</span></div>
+    <div class="callout callout-warn"><strong>Caution</strong><p>AI agents fail in real-time demos. Always pre-record and edit to remove failures. Never demo live to a client — unless you've rehearsed the exact task dozens of times in that exact environment. Technical failures destroy credibility faster than any competitor can.</p></div>
+  </div>
+
+  <!-- TREND 5 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">📖 Trend 5 — Case Study Storytelling</h3>
+      <span class="badge badge-amber">High Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Structured narrative content following the arc: Client Problem → AI Solution Architecture → Implementation Process → Measurable Outcome. The format works as written posts, carousels, video scripts, and PDF lead magnets simultaneously.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">88%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:88%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Humans don't evaluate claims — they evaluate stories. A case study that follows narrative structure (problem, struggle, resolution) triggers the same engagement circuits as fiction. The measurable outcome at the end provides the rational justification for an emotionally driven buying decision. Readers mentally place themselves in the client's role.</p>
+      </div>
+      <div>
+        <h4>The Winning Structure</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li><strong style="color:var(--text);">The Before:</strong> Specific pain, quantified if possible ("spent 12 hours/week on X")</li>
+          <li><strong style="color:var(--text);">The Diagnosis:</strong> Root cause analysis (not just symptoms)</li>
+          <li><strong style="color:var(--text);">The Architecture:</strong> What you built and why (brief tech explanation)</li>
+          <li><strong style="color:var(--text);">The Proof:</strong> Hard metrics — hours saved, revenue increase, error rate reduction</li>
+          <li><strong style="color:var(--text);">The Lesson:</strong> What others in this industry can learn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">LinkedIn Article</span><span class="platform">Portfolio Website</span><span class="platform">Newsletter</span></div>
+  </div>
+
+  <!-- TREND 6 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">🎓 Trend 6 — Educational Content (AI Literacy for Business Owners)</h3>
+      <span class="badge badge-amber">High Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Simplified explanations of AI concepts, tools, and workflows targeted at non-technical decision-makers. "What is an AI agent and does your business need one?" "The 3 AI tools every [industry] business should know about in 2025." Demystification as a marketing strategy.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">82%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:82%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">The Expertise-Authority Halo effect: when you teach someone something valuable, they associate that value with you. Business owners are overwhelmed by AI jargon and vendor claims. The person who simplifies this chaos earns trust and top-of-mind recall. Educational content also has a much longer shelf life than demo videos — a "what is an AI agent" post from 6 months ago still ranks and generates leads.</p>
+      </div>
+      <div>
+        <h4>Content Angles That Work</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>"The difference between AI automation and AI agents — and which one your business actually needs"</li>
+          <li>"5 AI tools a [niche] business can implement this week without a developer"</li>
+          <li>"Why your ChatGPT experiments aren't working — and what to do instead"</li>
+          <li>"What to ask an AI agency before hiring them (from an AI agency)"</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">LinkedIn</span><span class="platform">Newsletter</span><span class="platform">YouTube</span></div>
+    <div class="callout callout-tip"><strong>Pro Tip</strong><p>Write the educational content that your competitors are too proud to write. "AI for beginners" posts get dismissed by technical people but devoured by the business owners who are actually signing contracts.</p></div>
+  </div>
+
+  <!-- TREND 7 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">🎬 Trend 7 — Behind-the-Scenes Build Vlogs</h3>
+      <span class="badge badge-cyan">Emerging</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Documentary-style content showing the real process of building an AI solution — including mistakes, pivots, and client communication. The authenticity is the differentiator. Think "day in the life of an AI agency" rather than polished demo.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">76%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:76%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Transparency builds asymmetric trust. When you show your failures alongside your successes, you signal that you have nothing to hide. The parasocial relationship created by vlog-style content also makes potential clients feel like they know you before the first call — reducing sales friction dramatically. This format also works as ongoing social proof that you're actively working and shipping.</p>
+      </div>
+      <div>
+        <h4>Your Entry Strategy</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>Record your screen while building any portfolio piece from Section 4</li>
+          <li>Add light narration — explain your decision-making, not just your actions</li>
+          <li>Include one failure per episode: "This approach didn't work because..."</li>
+          <li>Aim for 8–15 minutes on YouTube; cut a 60-second highlight for LinkedIn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">YouTube</span><span class="platform">LinkedIn (clip)</span></div>
+  </div>
+
+  <!-- TREND 8 -->
+  <div class="card" style="margin-bottom:1.25rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+      <h3 style="margin:0;">🎯 Trend 8 — Niche-Specific AI Solutions</h3>
+      <span class="badge badge-amber">High Growth</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:0.75rem;">Content and portfolio pieces that speak exclusively to one vertical — real estate, e-commerce, law, healthcare, accounting, hospitality. "AI for real estate agents" outperforms "AI for businesses" in every measurable metric: click-through rate, email opens, demo bookings.</p>
+    <div class="meter-label"><span>Trend Strength</span><span style="color:var(--purple-light); font-weight:600;">91%</span></div>
+    <div class="meter"><div class="meter-fill" style="width:91%"></div></div>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h4>Why It Works Psychologically</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Recognition drives trust. When a real estate agent reads "AI tools for real estate agencies" and sees their exact problems described accurately, they feel understood before they've spoken to you. This "you know my world" reaction is the fastest path to a sales conversation. Generic agencies are evaluated on price; niche specialists are evaluated on fit.</p>
+      </div>
+      <div>
+        <h4>Highest-Value Niches (2025)</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li><strong style="color:var(--text);">Real Estate:</strong> Lead nurturing, property description generation, virtual staging</li>
+          <li><strong style="color:var(--text);">E-commerce:</strong> Product photography, ad creative, customer service automation</li>
+          <li><strong style="color:var(--text);">Legal:</strong> Document summarization, contract review, client intake automation</li>
+          <li><strong style="color:var(--text);">Healthcare (admin):</strong> Appointment scheduling, patient FAQs, billing follow-up</li>
+          <li><strong style="color:var(--text);">SaaS:</strong> Onboarding automation, support deflection, content marketing at scale</li>
+        </ul>
+      </div>
+    </div>
+    <div class="platform-row"><span>Best Platforms:</span>&nbsp;<span class="platform">LinkedIn</span><span class="platform">Industry Forums</span><span class="platform">Niche Email Lists</span></div>
+    <div class="callout callout-stat"><strong>Conversion Data</strong><p>Niche-specific landing pages convert at 3–5× the rate of generic agency pages (est.). A page that says "AI Automation for Real Estate Agencies" targeting real estate professionals will outperform a generic "AI Agency" page for that audience on every metric.*</p></div>
+  </div>
+  <p class="footnote">* Estimates based on industry benchmarks. Results vary by niche, audience quality, and execution.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 3: COMPETITIVE ANALYSIS                       -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="competition">
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <div>
+      <div class="section-title">Competitive Analysis</div>
+      <div class="section-sub">What the top AI agencies and platforms do — and the gaps a new agency can exploit</div>
+    </div>
+  </div>
+
+  <p class="body">The competitive landscape for AI agencies has two tiers: large AI platforms that have pivoted to agency/enterprise services (Jasper, Copy.ai, Typeface) and pure-play boutique agencies. Understanding both tiers reveals where the real opportunity lies for a new entrant.</p>
+
+  <div class="table-wrap" style="margin-bottom:1.5rem;">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Agency / Platform</th>
+          <th>Primary Niche</th>
+          <th>Differentiator</th>
+          <th>Price Tier</th>
+          <th>Key Lesson for You</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong style="color:var(--text);">Jasper</strong></td>
+          <td>Enterprise AI content</td>
+          <td>Brand voice training + team workflows</td>
+          <td>$$$ (Enterprise SaaS)</td>
+          <td>They win on brand consistency — your edge is implementation speed they can't match</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Copy.ai</strong></td>
+          <td>Go-to-market content at scale</td>
+          <td>10M+ users, pre-built playbook templates</td>
+          <td>$$ (SaaS)</td>
+          <td>They're a tool, not an agency. Clients need someone to own the strategy — that's you</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Pencil</strong></td>
+          <td>AI ad creative for DTC brands</td>
+          <td>Performance prediction before launch</td>
+          <td>$$$ (Agency rates)</td>
+          <td>Niche-vertical focus is their moat — copy this playbook for your own vertical</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Typeface</strong></td>
+          <td>AI brand content (enterprise)</td>
+          <td>Multi-LLM, deep brand guidelines integration</td>
+          <td>$$$$ (Enterprise only)</td>
+          <td>Too expensive and too slow for SMBs. That's your entire market</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">10Web</strong></td>
+          <td>AI WordPress + web agency</td>
+          <td>200K+ users; full-stack AI web builds</td>
+          <td>$ (SaaS + agency)</td>
+          <td>Volume play — they commoditize websites. Offer strategy + automation they can't</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-stat">
+    <strong>The Strategic Gap</strong>
+    <p>Every major AI platform above sells <em>software</em> — a tool clients must learn and operate themselves. None of them reliably sell <em>done-for-you implementation with ongoing optimization</em> for budgets under $5K/month. That gap is your market. A $3,000/month retainer for "AI operations management" for an SMB is a service that none of these platforms can deliver at scale.</p>
+  </div>
+
+  <h2 class="inline-grad" style="margin-top:2rem;">What Converting Agency Websites Have in Common</h2>
+  <p class="body">Analyzing the top-converting AI agency websites (based on publicly visible conversion signals — case studies, testimonials, clear CTAs, and niche targeting) reveals a consistent structure:</p>
+
+  <div class="grid-2">
+    <div class="card card-accent">
+      <h3>Section Pattern That Converts</h3>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Results-First Hero</strong><span> — The headline quantifies the outcome, not the service. "We helped 47 e-commerce brands reduce content costs by 60%" beats "AI Content Agency."</span></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Social Proof Strip</strong><span> — 5–8 client logos or "as seen in" publications immediately below the fold. Trust before explanation.</span></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-content"><strong>3-Service Cards</strong><span> — Never more than 3 primary services on the homepage. Overwhelm kills conversion. Each card has a price anchor or a "Starting at $X" marker.</span></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Featured Case Study</strong><span> — One deep-dive case study above the fold with a real metric as the headline: "63% cost reduction in 30 days."</span></div></div>
+        <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Process Section</strong><span> — 4-step workflow showing what happens after "Book a Call." Reduces anxiety about working with a new vendor.</span></div></div>
+        <div class="step"><div class="step-num">6</div><div class="step-content"><strong>Video Proof</strong><span> — A 90-second "what we do and why it works" founder video. Face = trust in professional services.</span></div></div>
+        <div class="step"><div class="step-num">7</div><div class="step-content"><strong>Single CTA Repeated</strong><span> — One CTA (e.g., "Book a Free AI Audit") repeated 4–5 times down the page. Never two competing CTAs.</span></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="card card-cyan" style="margin-bottom:1rem;">
+        <h3>Personal Brand vs. Company Brand</h3>
+        <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">In 2024–2025, personal brands are dramatically outperforming company brands in the AI agency space. Here's why:</p>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li>LinkedIn algorithm favors personal posts over company page posts by 5–10× (est.)</li>
+          <li>Clients hire people, not companies — especially for high-trust advisory work</li>
+          <li>Personal brand content is authentic and harder to copy; company brand content is generic</li>
+          <li>Personal brand builds faster with zero budget (your existing network is the launch pad)</li>
+        </ul>
+        <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Recommendation</strong><p>For the first 12 months, invest 80% of your content effort in personal brand (your name, your face, your story) and 20% in company brand. Flip this ratio once you have case studies and a team.</p></div>
+      </div>
+      <div class="card">
+        <h3>LinkedIn Content Patterns That Drive Leads</h3>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li><strong style="color:var(--text);">Tool teardown posts:</strong> "I tested 6 AI image tools so you don't have to" → high saves</li>
+          <li><strong style="color:var(--text);">Contrarian takes:</strong> "AI agents aren't ready for production yet — here's what actually works" → high comments</li>
+          <li><strong style="color:var(--text);">Micro case studies:</strong> 3-paragraph problem/solution/result → high shares</li>
+          <li><strong style="color:var(--text);">Workflow screenshots:</strong> Show a real n8n or Make.com workflow with annotations → high saves</li>
+          <li><strong style="color:var(--text);">Income transparency:</strong> "I made $X last month from AI services — here's the breakdown" → viral but risky</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 4: PORTFOLIO CONTENT IDEAS                    -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="content">
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <div>
+      <div class="section-title">Portfolio Content Ideas</div>
+      <div class="section-sub">10 high-impact portfolio pieces with step-by-step tutorials, platform tips, and common mistakes to avoid</div>
+    </div>
+  </div>
+
+  <p class="body">Each portfolio piece below is designed to serve double duty: it demonstrates your capability to potential clients while simultaneously generating inbound traffic and leads through content distribution. Every piece can be produced with free or low-cost tools.</p>
+
+  <!-- IDEA 1 -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+      <h3 style="margin:0;">💰 Idea 1 — The "Client Time Saved" Calculator</h3>
+      <div style="display:flex; gap:0.5rem;"><span class="badge badge-green">Beginner</span><span class="badge badge-blue">Lead Magnet</span></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">An interactive HTML/JavaScript tool embedded on your portfolio site. The user inputs their team size, hourly rate, and how many hours per week they spend on a specific task. The calculator outputs monthly cost of the status quo, projected savings with AI, and a 12-month ROI estimate. Collecting email before showing results turns it into a lead machine.</p>
+    <div class="grid-2">
+      <div>
+        <h4>Step-by-Step Tutorial</h4>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Define Your Formula</strong><span> — Monthly cost = (Team size × hourly rate × hours/week × 4.3). AI savings = monthly cost × 0.65 (use 65% as a conservative estimate, label as estimate).</span></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Build in HTML/JS</strong><span> — Three number inputs, one calculate button, results section that appears on click. No backend needed. Total build time: 2–3 hours.</span></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Add Email Gate</strong><span> — Use Mailchimp's embedded form. Show a blurred preview of results, then collect email to reveal. Use Zapier to notify you when someone submits.</span></div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Niche the Language</strong><span> — Replace generic labels with industry terms. For real estate: "Hours/week on property listing copy." For law: "Hours/week on intake paperwork."</span></div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Distribute as Content</strong><span> — Post a screenshot showing a "10-person team, $75/hr rate = $124,200/year saved" result on LinkedIn. Add the calculator URL. Watch the clicks.</span></div></div>
+        </div>
+      </div>
+      <div>
+        <h4>Platform Tips</h4>
+        <div class="platform-row"><span class="platform">LinkedIn</span><span class="platform">Twitter/X</span><span class="platform">Reddit (niche subs)</span></div>
+        <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Share the calculator as a LinkedIn post with a hook like: "I built a free tool that calculates what manual [task] is costing your team. Spoiler: it's probably more than you think." Link in first comment (not the post itself — LinkedIn suppresses external links in posts).</p>
+        <div class="callout callout-warn" style="margin-top:0.75rem;"><strong>Mistake to Avoid</strong><p>Don't use overly optimistic savings estimates. A 90% savings claim reads as fake. 40–65% is credible and still compelling. Label all estimates clearly.</p></div>
+        <h4 style="margin-top:1rem;">Tools Needed</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">HTML + vanilla JavaScript, Mailchimp (free tier), Zapier (free tier), your existing portfolio site. Total cost: $0.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEA 2 -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+      <h3 style="margin:0;">🎥 Idea 2 — Live AI Agent Demo Video</h3>
+      <div style="display:flex; gap:0.5rem;"><span class="badge badge-amber">Intermediate</span><span class="badge badge-red">High Impact</span></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">A 3–5 minute screen recording of an AI agent completing a real, multi-step business task with no human intervention. The task should be something your target client does manually every week. This is your single most powerful portfolio piece.</p>
+    <div class="grid-2">
+      <div>
+        <h4>Step-by-Step Tutorial</h4>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Choose the Task</strong><span> — Pick something specific: "Research 20 e-commerce brands, extract their ad spend range, compile into a Google Sheet." Generic tasks ("write an email") don't impress.</span></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Build the Agent</strong><span> — Use n8n with AI nodes, or Claude's tool-use API with a custom script. Test the agent 10+ times until it runs cleanly. Record only the clean run.</span></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Record with OBS or Loom</strong><span> — Record at 1080p. Set up before recording: close irrelevant tabs, use a clean browser profile, disable notifications.</span></div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Add Context Overlays</strong><span> — In CapCut or DaVinci Resolve, add text overlays at key moments: "Agent is now reading all 20 company websites in parallel." This helps non-technical viewers understand what's happening.</span></div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-content"><strong>End With the Output</strong><span> — Always show the final deliverable (the completed spreadsheet, the drafted emails, the compiled report). The output is the proof.</span></div></div>
+        </div>
+      </div>
+      <div>
+        <h4>Example Script Outline</h4>
+        <div class="callout callout-tip">
+          <strong>Script Structure (3 min 30 sec)</strong>
+          <ul>
+            <li>0:00–0:15 — Hook: "This is what a $50K/year hire does. I'm replacing it with a $200/month AI agent."</li>
+            <li>0:15–0:45 — Show the task starting: agent receives its instructions</li>
+            <li>0:45–2:30 — Sped-up footage (3×) of agent working through the task</li>
+            <li>2:30–3:00 — Real-time at the finish: show final output being completed</li>
+            <li>3:00–3:30 — Results summary: time taken, what it would have cost a human, CTA</li>
+          </ul>
+        </div>
+        <h4 style="margin-top:0.75rem;">Tools Needed</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">n8n (free self-hosted or $20/mo cloud), OBS Studio (free), CapCut (free), Claude API ($5–10 for testing).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEA 3 -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+      <h3 style="margin:0;">📑 Idea 3 — The Industry Report ("State of AI in [Industry] 2025")</h3>
+      <div style="display:flex; gap:0.5rem;"><span class="badge badge-amber">Intermediate</span><span class="badge badge-purple">Authority Builder</span></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">A 12–20 page PDF report analyzing how AI is changing a specific industry. Positioned as a free resource. This establishes you as an authority, drives email subscriptions, and gives you 3 weeks of LinkedIn content from a single research session.</p>
+    <div class="grid-2">
+      <div>
+        <h4>Step-by-Step Tutorial</h4>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Choose Your Niche</strong><span> — Pick the industry you're targeting. The report title becomes your SEO anchor: "State of AI in Real Estate 2025."</span></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Research with AI</strong><span> — Use Perplexity Pro + Claude to research industry pain points, current AI adoption rates, tool usage stats. Compile raw notes in a document. Takes 3–4 hours.</span></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Structure: 6 Chapters</strong><span> — (1) Current State, (2) Key Pain Points AI Solves, (3) Tools Landscape, (4) Case Study, (5) Implementation Roadmap, (6) About Your Agency + Free Offer.</span></div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Design in Canva</strong><span> — Use a dark tech-themed template. Add data visualizations using Canva charts. Include your logo and website on every page.</span></div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Distribute via LinkedIn Lead Gen Form</strong><span> — LinkedIn's native lead gen forms require zero landing page. "Get the free report" button collects name + email + company. Costs ~$5–10/day in ads if you choose to promote.</span></div></div>
+        </div>
+      </div>
+      <div>
+        <h4>Why This Specifically Works</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">Reports have perceived value that blog posts don't. A 16-page PDF titled "State of AI in Legal Services 2025" looks like something a consultancy would charge $500 for. Giving it away free creates reciprocity and positions you as the most authoritative AI resource in that vertical before you have a single client.</p>
+        <div class="callout callout-pro"><strong>Distribution Multiplier</strong><p>After publishing, email every industry association, niche newsletter, and industry blogger in your vertical. Offer the report as a free resource for their audience. One newsletter mention can generate 500+ leads.</p></div>
+        <h4 style="margin-top:0.75rem;">Tools Needed</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Perplexity Pro ($20/mo), Claude (API or claude.ai), Canva Pro ($15/mo or free tier). Total investment: ~$35.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEA 4 -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+      <h3 style="margin:0;">💬 Idea 4 — Chatbot Live Demo on Portfolio Site</h3>
+      <div style="display:flex; gap:0.5rem;"><span class="badge badge-red">Advanced</span><span class="badge badge-red">High Impact</span></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">An embedded chatbot on your portfolio site that does something genuinely impressive for your target niche — not just "hi, how can I help you?" but a fully functional AI assistant that answers domain-specific questions, qualifies leads, books meetings, or completes a useful task for the visitor.</p>
+    <div class="grid-2">
+      <div>
+        <h4>Step-by-Step Tutorial</h4>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Choose a Compelling Use Case</strong><span> — For a real estate niche: a bot that answers "what AI tools should a real estate agency use?" with specific, accurate recommendations. For legal: a bot that explains a specific area of law in plain English.</span></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Build with Voiceflow or Botpress</strong><span> — Both have free tiers and visual builders. Connect to Claude or GPT-4 API for intelligence. Build the conversation flow (greeting → intent detection → specialized response → CTA).</span></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Add a Knowledge Base</strong><span> — Upload industry-specific documents (public reports, your own writing) so the bot can cite accurate information. This dramatically increases perceived quality.</span></div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Embed on Your Site</strong><span> — Both Voiceflow and Botpress provide a JavaScript snippet. Add to your portfolio page. Test on mobile — many visitors will be on phones.</span></div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Add a Booking CTA</strong><span> — At the end of every conversation path, offer "Want me to build something like this for your business? Book a 20-min call" with a Calendly link.</span></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="callout callout-warn"><strong>Critical Mistake to Avoid</strong><p>Don't deploy a generic chatbot that just answers FAQs about your agency. The bot has to do something impressive that demonstrates AI capability — not serve as a fancy contact form. Visitors are evaluating your work by interacting with the bot itself.</p></div>
+        <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Upgrade Idea</strong><p>Build a chatbot that does "AI content analysis" — paste in any piece of copy and the bot tells you how to improve it using AI. This is immediately useful, shows off your skills, and naturally leads to "want me to do this for your whole content strategy?"</p></div>
+        <h4 style="margin-top:0.75rem;">Tools Needed</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Voiceflow (free tier), Claude API or OpenAI API (~$10–20/month for moderate traffic), Calendly (free tier).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEA 5 -->
+  <div class="card" style="margin-bottom:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+      <h3 style="margin:0;">⚙️ Idea 5 — Workflow Automation Showcase (Animated Diagram)</h3>
+      <div style="display:flex; gap:0.5rem;"><span class="badge badge-green">Beginner</span><span class="badge badge-blue">Visual Impact</span></div>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">A high-quality visual diagram of a complete AI automation workflow for a specific business problem. Designed to be immediately shareable on LinkedIn ("save this for later"), it demonstrates technical depth without requiring the viewer to understand the underlying code.</p>
+    <div class="grid-2">
+      <div>
+        <h4>Example Workflow to Diagram</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Title: "The 7-Step AI Lead Qualification System for Real Estate Agencies"</p>
+        <div class="timeline" style="margin-top:0.75rem;">
+          <div class="timeline-item"><h4>Step 1: Lead Form Submission</h4><p>Typeform/website form → triggers Make.com workflow</p></div>
+          <div class="timeline-item"><h4>Step 2: AI Qualification</h4><p>Claude analyzes lead data, scores 1–10 based on criteria</p></div>
+          <div class="timeline-item"><h4>Step 3: CRM Entry</h4><p>Automatically added to HubSpot with AI-generated notes</p></div>
+          <div class="timeline-item"><h4>Step 4: Personalized Outreach</h4><p>AI writes and sends a personalized first-contact email</p></div>
+          <div class="timeline-item"><h4>Step 5: Follow-up Sequence</h4><p>3-email sequence triggered based on response/no-response</p></div>
+          <div class="timeline-item"><h4>Step 6: Meeting Booking</h4><p>AI identifies interested leads, sends Calendly link automatically</p></div>
+          <div class="timeline-item"><h4>Step 7: Handoff Report</h4><p>Agent prepares a brief for the human sales rep before the call</p></div>
+        </div>
+      </div>
+      <div>
+        <h4>Design Tips</h4>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+          <li>Use Whimsical, Figma, or Miro to design the diagram</li>
+          <li>Export as a high-res PNG (2400px wide minimum for LinkedIn)</li>
+          <li>Use a dark background with colored nodes (different colors for different tools)</li>
+          <li>Add a legend showing which tools power each step</li>
+          <li>Include a "Time saved per week: 8 hours (est.)" stat prominently</li>
+        </ul>
+        <div class="callout callout-tip"><strong>Content Strategy</strong><p>Post the diagram on LinkedIn with the caption: "I built this system for a real estate agency. They were spending 10 hours/week on manual lead follow-up. Now it runs automatically. Here's how it works (save this)." The "save this" instruction increases saves by 3–4× (est.), which boosts LinkedIn algorithm distribution significantly.</p></div>
+        <h4 style="margin-top:0.75rem;">Tools Needed</h4>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Whimsical (free), Figma (free tier), or Miro (free tier). Design time: 3–4 hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEAS 6-10 condensed but still detailed -->
+  <div class="grid-2" style="gap:1.25rem;">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+        <h3 style="margin:0;">🎤 Idea 6 — Client Testimonial Video</h3>
+        <span class="badge badge-green">Beginner</span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">A 90–120 second video of a real or spec client describing their problem and your solution's impact. The structure matters more than production quality.</p>
+      <h4>The Winning Script Structure</h4>
+      <ol style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li>What was your situation before? (10 sec)</li>
+        <li>What specific problem were you trying to solve? (15 sec)</li>
+        <li>What did the solution do exactly? (25 sec)</li>
+        <li>What changed in numbers? (20 sec)</li>
+        <li>Who would you recommend this to? (15 sec)</li>
+      </ol>
+      <div class="callout callout-tip"><strong>No Real Clients Yet?</strong><p>Interview a colleague who let you build something for them for free. Even a peer giving feedback on your spec work counts if framed as "I tested this with a [industry] professional." Be transparent.</p></div>
+      <div class="platform-row"><span class="platform">LinkedIn</span><span class="platform">Portfolio Website</span></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+        <h3 style="margin:0;">🔍 Idea 7 — The "AI Readiness Audit" Free Tool</h3>
+        <span class="badge badge-amber">Intermediate</span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">A 10-question assessment that evaluates a business's current AI readiness and outputs a score (1–100) with personalized recommendations. The ultimate lead magnet because it delivers immediate, personalized value.</p>
+      <h4>The 5 Audit Dimensions</h4>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li><strong style="color:var(--text);">Data Quality</strong> — Do they have structured, accessible data?</li>
+        <li><strong style="color:var(--text);">Process Documentation</strong> — Are key workflows written down?</li>
+        <li><strong style="color:var(--text);">Tool Stack</strong> — Are they using any automation tools already?</li>
+        <li><strong style="color:var(--text);">Team AI Literacy</strong> — Does the team understand basic AI concepts?</li>
+        <li><strong style="color:var(--text);">Budget Awareness</strong> — Is there a realistic budget allocated for AI tools?</li>
+      </ul>
+      <div class="callout callout-pro"><strong>Conversion Mechanic</strong><p>At the end, show scores for each dimension and offer: "Your lowest score is in Data Quality. This is exactly where we start with every client. Book a free 20-min call to discuss your results." This personalizes the sales pitch automatically.</p></div>
+      <h4 style="margin-top:0.75rem;">Build With</h4>
+      <p style="font-size:0.82rem; color:var(--text-muted);">Typeform (free tier, conditional logic), Tally.so (free, better for custom design), or build in HTML/JS for full control.</p>
+      <div class="platform-row"><span class="platform">Portfolio Website</span><span class="platform">LinkedIn DMs</span><span class="platform">Cold Outreach</span></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+        <h3 style="margin:0;">📱 Idea 8 — LinkedIn Carousel Post</h3>
+        <span class="badge badge-green">Beginner</span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">"5 AI workflows saving [industry] businesses 10+ hours/week." A swipeable PDF carousel is LinkedIn's highest-engagement format for educational content. Each slide = one workflow, one clear visual, one key stat.</p>
+      <h4>Carousel Structure (10 slides)</h4>
+      <ol style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li>Cover slide: Bold title + "Swipe to see all 5 →"</li>
+        <li>Teaser: "Most [industry] businesses are wasting 10+ hours/week on tasks AI can handle"</li>
+        <li>Slides 3–7: Workflow 1–5 — Tool name, what it automates, time saved (est.)</li>
+        <li>Summary: Combined time savings</li>
+        <li>CTA: "Want one built for your business? Link in comments"</li>
+        <li>About you: Photo, 2-line bio, offer</li>
+      </ol>
+      <div class="callout callout-tip"><strong>Design Rule</strong><p>Each slide must be readable in 3 seconds. No paragraphs — bullet points and large stats only. Use Canva with a consistent template. Dark background, gradient accents. Export as a single PDF and post directly to LinkedIn.</p></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+        <h3 style="margin:0;">▶️ Idea 9 — YouTube Tutorial</h3>
+        <span class="badge badge-amber">Intermediate</span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">"How I automated [specific task] for a [type of business]" — a full walkthrough tutorial showing every step of building a real AI solution. This is your best SEO asset and longest-shelf-life content type.</p>
+      <h4>The High-Retention Structure</h4>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Hook (0–30 sec)</strong><span> — Show the finished result first. "Here's the AI system I built. It saves 8 hours/week. Here's exactly how I did it."</span></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Context (30–90 sec)</strong><span> — Explain the client's problem in vivid detail. Make the viewer feel the pain before the solution.</span></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Build (90 sec – 12 min)</strong><span> — Step-by-step screen recording. Narrate decisions, not just actions.</span></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Results (12–14 min)</strong><span> — Show the system running. Show the output. Show the metric improvement.</span></div></div>
+        <div class="step"><div class="step-num">5</div><div class="step-content"><strong>CTA (14–15 min)</strong><span> — "If you want this built for your business, link in description."</span></div></div>
+      </div>
+      <div class="callout callout-warn" style="margin-top:0.75rem;"><strong>Mistake</strong><p>Don't make the tutorial too generic. "How to use ChatGPT" has zero competitive advantage. "How I built an AI customer onboarding system for a SaaS startup in one afternoon" is specific enough to rank AND attract qualified viewers.</p></div>
+    </div>
+
+    <div class="card" style="grid-column: 1 / -1;">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+        <h3 style="margin:0;">🐦 Idea 10 — Twitter/X Viral Thread Format</h3>
+        <span class="badge badge-green">Beginner</span>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:1rem;">A structured thread that teaches one specific AI workflow or insight, positioned as "the thing I wish I knew before starting my AI agency." Twitter/X threads that teach something specific with a strong hook regularly reach 50K–500K+ impressions organically.</p>
+      <div class="grid-2">
+        <div>
+          <h4>Viral Thread Formula</h4>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Tweet 1 — The Hook</strong><span> — Bold claim + promise: "I automated our entire client onboarding in 3 days using free tools. Here's the exact system (thread) 🧵"</span></div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Tweets 2–3 — The Problem</strong><span> — Paint the painful before-state. Numbers make it real: "We were spending 4 hours per client just on contract signing and welcome emails."</span></div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Tweets 4–8 — The System</strong><span> — One tweet per step. Each tweet = one tool + one action + one outcome. Include screenshots for every other tweet.</span></div></div>
+            <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Tweet 9 — The Result</strong><span> — Hard numbers. "Result: 4 hours → 12 minutes. 96% time saved. Zero manual intervention."</span></div></div>
+            <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Tweet 10 — CTA + Retweet Ask</strong><span> — "If this helped, RT tweet 1 so others can find it. Follow me for more AI workflows every week."</span></div></div>
+          </div>
+        </div>
+        <div>
+          <h4>Thread Topics That Consistently Go Viral</h4>
+          <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+            <li>"The 5 AI tools I use every single day (and why I dropped the other 12)"</li>
+            <li>"I tested 8 AI agents for 30 days. Here's what actually works in production"</li>
+            <li>"How I built a $10K/month AI service business with $47 in tools"</li>
+            <li>"The workflow that saves my clients $8,000/month (all automatable today)"</li>
+            <li>"Most AI agencies are selling the wrong things. Here's what businesses actually pay for"</li>
+          </ul>
+          <div class="callout callout-pro"><strong>Timing Matters</strong><p>Post between 8–10am or 5–7pm in your primary audience's timezone. Engage with every reply in the first hour — early engagement signals tell the algorithm to amplify the thread. Never post and disappear.</p></div>
+          <div class="platform-row" style="margin-top:0.75rem;"><span class="platform">Twitter/X</span><span class="platform">Repurpose → LinkedIn</span><span class="platform">Repurpose → Newsletter</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 5: TREND APPROACH TIPS                        -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="approach">
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <div>
+      <div class="section-title">Trend-by-Trend Approach Guide</div>
+      <div class="section-sub">For each trend: how to enter it on zero budget, distribution strategy, conversion tactics, and what not to do</div>
+    </div>
+  </div>
+
+  <p class="body">Knowing a trend exists isn't the same as knowing how to exploit it. This section maps each trend from Section 2 to a concrete entry strategy for a new agency with no existing audience.</p>
+
+  <div style="display:flex; flex-direction:column; gap:1rem;">
+
+    <div class="card card-accent">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">Before/After Transformation Videos</h3>
+        <span class="badge badge-green">Best Starting Trend for New Agencies</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h4>Low-Budget Entry</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Pick one task you perform manually today. Record it. Then automate it with a free tool (Make.com, Zapier, or n8n). Record the automation running. Edit in CapCut (free). Total cost: $0. Time: 3–4 hours. This is the single easiest high-impact piece you can produce this week.</p>
+          <h4 style="margin-top:0.75rem;">Distribution Strategy</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Post to LinkedIn as a native video (not YouTube link — LinkedIn suppresses external links). Use a hook like "This task was taking 3 hours. Now it takes 4 minutes. Here's the whole thing." Post the same video vertically to TikTok and Instagram Reels within the same day.</p>
+        </div>
+        <div>
+          <h4>Conversion Tactics</h4>
+          <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+            <li>End every video with: "Want me to build this for your business? Link in comments/bio"</li>
+            <li>Reply to every comment — even "cool!" — within 2 hours of posting</li>
+            <li>DM everyone who likes or saves the video: "Glad you found this useful — what task in your business eats the most time?"</li>
+          </ul>
+          <div class="callout callout-warn"><strong>Red Flag</strong><p>Don't make the same type of before/after video twice in a row. Rotate: one automation demo, one AI output comparison, one workflow visualization. Repetition kills engagement velocity.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-cyan">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">"I Built X in Y Minutes" Content</h3>
+        <span class="badge badge-amber">Best for YouTube + LinkedIn</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h4>Low-Budget Entry</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Your first "build" doesn't need to be for a paying client. Pick an impressive spec project that solves a visible problem. "I built a free AI tool for Shopify store owners in 45 minutes" — build a simple AI product description generator using Claude API + Vercel (free tier). Real, functional, impressive.</p>
+          <h4 style="margin-top:0.75rem;">Distribution Strategy</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Long-form build videos go on YouTube (8–15 min). Cut a 60-second highlight for LinkedIn. Post a Twitter thread with screenshots of the key moments. Always include a link to the finished tool so people can experience it directly — this transforms passive viewers into active leads.</p>
+        </div>
+        <div>
+          <h4>Engagement Tactics</h4>
+          <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+            <li>Post the YouTube video URL in LinkedIn comments (not the post) — this is the standard workaround for LinkedIn's link suppression</li>
+            <li>Ask a question at the end: "What task would YOU want to build this for?" — generates comments that boost reach</li>
+            <li>Respond to every "how did you do X?" question with a detailed answer in the comments — this creates an extended tutorial in the comments section that increases time spent on the post</li>
+          </ul>
+          <div class="callout callout-pro"><strong>Pro Move</strong><p>Publish the build tutorial as a free Notion or Gumroad resource after posting the video. "The exact workflow I used in the video — free download." This captures emails from people who found the video weeks or months later via YouTube search.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">ROI Calculators & Cost Visualizers</h3>
+        <span class="badge badge-blue">Best for Lead Generation</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h4>Low-Budget Entry</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Build a simple HTML page with 3–4 input fields and a calculate button. Host on GitHub Pages (free) or Vercel (free). Use vanilla JavaScript only — no frameworks needed. The calculator doesn't need to be sophisticated. It needs to produce a number that feels personally relevant to the viewer.</p>
+        </div>
+        <div>
+          <h4>Converting Viewers to Leads</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Use this sequence: (1) They use the calculator, (2) They see their savings estimate, (3) A modal appears: "Based on these numbers, you could implement this in 2–4 weeks. Want a free implementation roadmap? Enter your email." (4) You send a 3-email sequence: result summary → case study → free call offer.</p>
+          <div class="callout callout-warn"><strong>Red Flag</strong><p>Don't build a calculator that only outputs a generic message. Every output should feel uniquely calculated. "Your team of 8 spending 3hrs/week at $65/hr is spending $87,360/year on this task" is specific and personal. "You could save a lot of money" is useless.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">AI Agent Demos</h3>
+        <span class="badge badge-red">Highest Impact, Hardest to Execute</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h4>Low-Budget Entry</h4>
+          <p style="font-size:0.82rem; color:var(--text-muted);">Start with n8n (free self-hosted). Build a simple but visually impressive agent: one that scrapes a website, processes the data through an LLM, and outputs a formatted report. The complexity of the task matters less than the visual drama of watching it run autonomously. Set up a compelling task that takes 2–4 minutes to complete — long enough to be impressive, short enough to hold attention.</p>
+        </div>
+        <div>
+          <h4>Production Quality Tips</h4>
+          <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+            <li>Record at 2× speed for the "boring" configuration setup, then switch to real-time when the agent runs</li>
+            <li>Use OBS Studio's replay buffer to capture the exact moment it completes successfully</li>
+            <li>Add a timer overlay showing elapsed time — "Agent running: 00:02:34"</li>
+            <li>Show the final output full-screen at the end — don't cut away before the viewer can read it</li>
+          </ul>
+          <div class="callout callout-warn"><strong>Never Do This</strong><p>Never show an agent failing in a portfolio piece. Build in error handling. Test obsessively. The demo is a curated highlight reel, not a live beta test.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-green">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">Niche-Specific AI Solutions</h3>
+        <span class="badge badge-green">Highest Long-Term ROI</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h4>How to Enter a Niche from Zero</h4>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Choose ONE niche</strong><span> — The temptation to serve everyone will kill your marketing effectiveness. Pick the niche where you have even one degree of proximity (worked in that industry, know someone in it, have done research on it).</span></div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Spend 2 weeks immersed</strong><span> — Read industry publications, join niche Facebook groups and subreddits, attend one virtual industry event. You need to speak their language before you can sell to them.</span></div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Create one niche-specific piece</strong><span> — One calculator, one automation diagram, one report. Distribute it in the niche communities you've joined.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <h4>Niche Distribution Channels</h4>
+          <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+            <li><strong style="color:var(--text);">Real Estate:</strong> ActiveRain, BiggerPockets forums, real estate Facebook groups</li>
+            <li><strong style="color:var(--text);">E-commerce:</strong> Shopify Community, r/ecommerce, eCommerceFuel</li>
+            <li><strong style="color:var(--text);">Legal:</strong> Above the Law, r/lawfirm, solo attorney Facebook groups</li>
+            <li><strong style="color:var(--text);">Healthcare Admin:</strong> r/HealthcareWorkers, medical billing forums, MGMA communities</li>
+            <li><strong style="color:var(--text);">SaaS:</strong> Product-led Alliance, SaaStr community, Indie Hackers</li>
+          </ul>
+          <div class="callout callout-pro"><strong>The Niche Compound Effect</strong><p>One niche case study generates referrals within that niche automatically. Satisfied clients talk to other businesses in their industry — not across industries. This makes niche specialization a referral flywheel that generalist agencies can never replicate.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 5B: PRICING & PACKAGING GUIDE                 -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="pricing">
+  <div class="section-header">
+    <span class="section-number">05B</span>
+    <div>
+      <div class="section-title">Pricing & Packaging Your AI Services</div>
+      <div class="section-sub">How to structure your offers, anchor your prices, and avoid the commodity trap that kills most new AI agencies</div>
+    </div>
+  </div>
+
+  <p class="body">Pricing is the most common failure point for new AI agencies. Most either underprice (treating themselves as a freelancer, not an agency) or overprice without the portfolio to justify it. This section gives you a tested pricing framework built for 2025 market conditions.</p>
+
+  <div class="callout callout-stat">
+    <strong>Market Reality Check</strong>
+    <p>The average AI automation project sold by boutique agencies in 2024–2025 ranges from $2,500 for a simple workflow automation to $85,000+ for a full AI operations overhaul for a mid-market company (est., Clutch.co agency listings). Your pricing should reflect the value delivered, not the hours spent building. An automation that saves a client $5,000/month is worth $15,000–$25,000 as a one-time project, regardless of whether it took you 10 hours or 50 to build.*</p>
+  </div>
+
+  <h2 class="inline-grad" style="margin-top:1.5rem;">The 3-Tier Offer Architecture</h2>
+  <p class="body">Present three tiers on your services page. The middle tier should be your primary offering. The low tier qualifies price-sensitive prospects and gives them a foot-in-the-door. The high tier anchors perception of value for the middle tier and captures the 10–20% of buyers who want the full solution.</p>
+
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card" style="border-top: 3px solid var(--green);">
+      <div style="margin-bottom:0.75rem;"><span class="badge badge-green">Starter</span></div>
+      <h3 style="font-size:1.5rem; font-family:'Space Grotesk',sans-serif; margin-bottom:0.25rem;">$1,500–$3,500</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:1rem;">One-time project</p>
+      <h4>What's Included</h4>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li>1 automation workflow (up to 5 steps)</li>
+        <li>1 AI integration (e.g., ChatGPT for email drafting)</li>
+        <li>Setup and documentation</li>
+        <li>2 weeks of support after delivery</li>
+        <li>1 round of revisions</li>
+      </ul>
+      <h4>Best For</h4>
+      <p style="font-size:0.82rem; color:var(--text-muted);">SMBs testing AI for the first time. Single-problem projects. Fast wins that demonstrate ROI before a larger engagement.</p>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Strategy</strong><p>This tier exists to start relationships. Deliver exceptional results and 60% of Starter clients will upgrade within 90 days (est.).</p></div>
+    </div>
+    <div class="card" style="border-top: 3px solid var(--purple); background: rgba(124,58,237,0.06);">
+      <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.75rem;"><span class="badge badge-purple">Growth</span><span class="badge badge-amber">Most Popular</span></div>
+      <h3 style="font-size:1.5rem; font-family:'Space Grotesk',sans-serif; margin-bottom:0.25rem;">$5,000–$15,000</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:1rem;">One-time project or $1,500–$3,500/month retainer</p>
+      <h4>What's Included</h4>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li>3–5 automation workflows</li>
+        <li>AI strategy session + roadmap document</li>
+        <li>1 custom AI tool or chatbot</li>
+        <li>Integration with existing CRM/tools</li>
+        <li>Team training session (1 hour)</li>
+        <li>30 days of priority support</li>
+        <li>Monthly performance report</li>
+      </ul>
+      <h4>Best For</h4>
+      <p style="font-size:0.82rem; color:var(--text-muted);">Growing SMBs and startups ready to automate multiple workflows. Marketing agencies wanting to add AI services. E-commerce brands scaling content operations.</p>
+    </div>
+    <div class="card" style="border-top: 3px solid var(--cyan);">
+      <div style="margin-bottom:0.75rem;"><span class="badge badge-cyan">Enterprise</span></div>
+      <h3 style="font-size:1.5rem; font-family:'Space Grotesk',sans-serif; margin-bottom:0.25rem;">$20,000–$85,000+</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:1rem;">Project-based or $5,000–$15,000/month retainer</p>
+      <h4>What's Included</h4>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li>Full AI operations audit and strategy</li>
+        <li>Unlimited automation workflows (scoped)</li>
+        <li>Custom AI agent development</li>
+        <li>API integrations with proprietary systems</li>
+        <li>Dedicated Slack channel + weekly calls</li>
+        <li>Full team training program</li>
+        <li>Quarterly strategy reviews</li>
+        <li>SLA-backed support</li>
+      </ul>
+      <h4>Best For</h4>
+      <p style="font-size:0.82rem; color:var(--text-muted);">Mid-market companies ($5M–$50M revenue) with complex workflows. Companies with a Chief AI Officer role or in the process of creating one. Marketing or ops teams with a dedicated AI budget.</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">Retainer vs. Project Pricing</h2>
+  <div class="grid-2" style="margin-bottom:1.5rem;">
+    <div class="card card-accent">
+      <h3>When to Use Project Pricing</h3>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+        <li><strong style="color:var(--text);">Well-defined deliverable</strong> — The client knows exactly what they want and you can scope it cleanly.</li>
+        <li><strong style="color:var(--text);">First engagement</strong> — Use a project to prove your value before proposing a retainer. The client takes less risk, you get a portfolio piece.</li>
+        <li><strong style="color:var(--text);">Build-and-handoff model</strong> — You're building something the client will maintain. Define the deliverable, deliver it, move on.</li>
+        <li><strong style="color:var(--text);">Tight budget clients</strong> — SMBs with no ongoing AI budget can justify a one-time investment easier than a monthly commitment.</li>
+      </ul>
+      <div class="callout callout-warn" style="margin-top:0.75rem;"><strong>Scope Creep Risk</strong><p>Always define what's out of scope in writing. "5 automation workflows" must be defined. Add a clause: "Additional workflows quoted separately at $X per workflow." Scope creep is the #1 reason project-based agencies lose money.</p></div>
+    </div>
+    <div class="card card-cyan">
+      <h3>When to Use Retainer Pricing</h3>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+        <li><strong style="color:var(--text);">Ongoing optimization</strong> — AI systems need tuning. Prompt updates, model upgrades, workflow adjustments. This is natural retainer work.</li>
+        <li><strong style="color:var(--text);">Content production</strong> — Monthly AI-generated content (blogs, social, emails) is inherently recurring.</li>
+        <li><strong style="color:var(--text);">AI agent maintenance</strong> — Agents break. APIs change. Models update. Offer a maintenance retainer for every agent you deploy.</li>
+        <li><strong style="color:var(--text);">Growing accounts</strong> — After a successful project, propose: "I can keep building and optimizing for $X/month." This is where agency revenue compounds.</li>
+      </ul>
+      <div class="callout callout-pro" style="margin-top:0.75rem;"><strong>Retainer Math</strong><p>5 clients at $2,000/month = $10,000 MRR with manageable workload. This is your 12-month target. You don't need 50 clients. You need 5 great ones on retainer.</p></div>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">The Value-Based Pricing Framework</h2>
+  <p class="body">Stop pricing by the hour. Price by the value you deliver. Here's the formula:</p>
+  <div class="card" style="margin-bottom:1rem;">
+    <h4>Step 1 — Quantify the Client's Current Cost</h4>
+    <p style="font-size:0.82rem; color:var(--text-muted);">Ask: "How many hours per week does your team spend on [task]?" Then calculate: Hours × Hourly Rate × 52 weeks = Annual cost of the problem. Example: 5 team members × 3 hrs/week × $50/hr × 52 = $39,000/year.</p>
+  </div>
+  <div class="card" style="margin-bottom:1rem;">
+    <h4>Step 2 — Project the Value Delivered</h4>
+    <p style="font-size:0.82rem; color:var(--text-muted);">Conservative 60% automation = $23,400/year saved. Your solution delivers $23,400 in annual value. Now price accordingly: a $6,500 one-time project = 3.6× ROI in year one. A $1,500/month retainer = $18,000/year for $23,400 in value = clear positive ROI every year.</p>
+  </div>
+  <div class="card" style="margin-bottom:1.5rem;">
+    <h4>Step 3 — Present the ROI, Not the Cost</h4>
+    <p style="font-size:0.82rem; color:var(--text-muted);">Never say "it will cost $6,500." Say: "Based on your team's current workflow, this system will save you approximately $23,400/year. The implementation investment is $6,500 — you'll be in positive ROI territory by month 4." This reframes a cost as an investment with a predictable return.</p>
+  </div>
+
+  <div class="callout callout-warn">
+    <strong>The Underpricing Trap</strong>
+    <p>Charging $500 for a workflow that saves a client $50,000/year doesn't make you more competitive — it makes you look unconfident and signals low quality. Clients in the $20K–$100K revenue range are accustomed to paying $2,000–$5,000 for a quality accountant, lawyer, or consultant. An AI system that saves them 10× that amount is worth pricing accordingly. Chronic underpricing is not a strategy; it's a symptom of imposter syndrome.*</p>
+  </div>
+  <p class="footnote">* All pricing ranges are market estimates based on publicly available agency listings and industry reports. Actual pricing should be validated against your specific market, niche, and delivered value.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 5C: CLIENT OUTREACH & CONVERSION SCRIPTS      -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="outreach">
+  <div class="section-header">
+    <span class="section-number">05C</span>
+    <div>
+      <div class="section-title">Client Outreach & Conversion Scripts</div>
+      <div class="section-sub">Real templates for cold email, LinkedIn DMs, and discovery calls — built around your portfolio pieces</div>
+    </div>
+  </div>
+
+  <p class="body">Your portfolio does nothing if nobody sees it. These outreach templates are designed to be used alongside specific portfolio pieces — each one references something you've already built from Section 4, making the outreach personal and relevant rather than generic.</p>
+
+  <div class="callout callout-stat">
+    <strong>Outreach Benchmarks (Est.)</strong>
+    <p>Cold email open rates in B2B: 25–40% with a specific subject line targeting a niche pain point. Response rates: 5–15% for well-personalized outreach. LinkedIn DM acceptance-to-reply rate: 15–25% when the message references specific content the recipient has engaged with. Video outreach (Loom) response rates: 40–60% higher than text-only outreach (est.). These numbers assume a targeted, relevant list — not mass spam.*</p>
+  </div>
+
+  <h2 class="inline-grad" style="margin-top:1.5rem;">Cold Email Templates</h2>
+
+  <div class="grid-2" style="margin-bottom:1.5rem;">
+    <div class="card card-accent">
+      <h3>Template 1 — The Calculator Hook</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: You've built the Time-Saved Calculator (Idea 1) and want to lead with it.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        <strong style="color:#f9a8d4; font-family:'Inter',sans-serif;">Subject:</strong> Quick question about [Company Name]'s content ops<br><br>
+        Hi [First Name],<br><br>
+        I build AI automation systems for [niche] businesses. I recently put together a free calculator that estimates what manual [specific task] is costing teams like yours — most [niche] businesses I've run it with are surprised by the number.<br><br>
+        [Link to calculator]<br><br>
+        I ran your approximate numbers based on [Company Name]'s size — wanted to share the result. Would it be worth a 15-minute call to discuss if any of it's applicable?<br><br>
+        [Your name]<br>
+        [Link to 1-2 portfolio examples]
+      </div>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Why It Works</strong><p>You're leading with a free tool that delivers immediate value. The "I ran your numbers" line creates curiosity and personalization without being invasive — they want to know what number you got.</p></div>
+    </div>
+
+    <div class="card card-cyan">
+      <h3>Template 2 — The Industry Report Lead</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: You've published your Industry Report (Idea 3) and are reaching out to businesses in that niche.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        <strong style="color:#f9a8d4; font-family:'Inter',sans-serif;">Subject:</strong> I wrote a report on AI in [niche] — thought you'd want this<br><br>
+        Hi [First Name],<br><br>
+        I spent 3 weeks researching how AI is changing [niche] businesses in 2025. The findings on [specific pain point relevant to their business] were particularly striking.<br><br>
+        You can download the full report here (it's free): [link]<br><br>
+        One finding that might be relevant to [Company Name] specifically: [one specific stat or finding from the report].<br><br>
+        If it sparks any questions about implementation, I'm happy to chat. No pitch — just a conversation about what's actually working.<br><br>
+        [Your name]
+      </div>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Why It Works</strong><p>You're giving before asking. The report establishes credibility before the prospect has spoken to you. The "no pitch" line reduces defensiveness and increases reply rate.</p></div>
+    </div>
+
+    <div class="card">
+      <h3>Template 3 — The Demo Video Outreach</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: You've built the AI Agent Demo (Idea 2) and want to send a Loom video personalizing it for their business.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        <strong style="color:#f9a8d4; font-family:'Inter',sans-serif;">Subject:</strong> 2-min video I made for [Company Name]<br><br>
+        Hi [First Name],<br><br>
+        I made a 2-minute Loom for you — it shows an AI agent automating [specific task relevant to their business]. I built a version for a similar [niche] company last month and wanted to show you what it looks like applied to your type of business.<br><br>
+        [Loom video link — thumbnail should show a preview of the agent running]<br><br>
+        Happy to build something like this for [Company Name] if it looks relevant. Worth a quick call?<br><br>
+        [Your name]
+      </div>
+      <div class="callout callout-pro" style="margin-top:0.75rem;"><strong>Personalization at Scale</strong><p>You don't need to build a custom demo for each prospect. Record one 60-second Loom that says "I built this for businesses like [Company Name]" and references their niche. Change the intro sentence per recipient. 80% personalization, 20% effort.</p></div>
+    </div>
+
+    <div class="card">
+      <h3>Template 4 — The Audit Offer</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: You're offering the free AI Readiness Audit (Idea 7) as a conversation starter.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        <strong style="color:#f9a8d4; font-family:'Inter',sans-serif;">Subject:</strong> Free AI audit for [niche] businesses this month<br><br>
+        Hi [First Name],<br><br>
+        I'm offering free 20-minute AI Readiness Audits for [niche] businesses this month. I'll assess [Company Name]'s current workflows and tell you specifically:<br><br>
+        • Which 3 processes are most automatable today<br>
+        • Estimated time and money savings if automated<br>
+        • The exact tools I'd recommend<br><br>
+        No obligation. I'm building case studies in [niche] and want the practice.<br><br>
+        [Calendly link]<br><br>
+        [Your name]
+      </div>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>The "I want the practice" Line</strong><p>This line of radical honesty disarms skepticism about why you'd give something away free. It's true (you do want practice and case studies), and it makes prospects feel they're doing you a favor — which makes them more likely to say yes.</p></div>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">LinkedIn DM Scripts</h2>
+  <p class="body">LinkedIn DMs work when they're short, specific, and lead with value. Never open with a pitch. The goal of the first message is only to start a conversation — not to close a sale.</p>
+
+  <div class="grid-2" style="margin-bottom:1.5rem;">
+    <div class="card card-accent">
+      <h3>DM Script 1 — After They Engage With Your Content</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: Someone liked, commented, or saved one of your LinkedIn posts.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        Hi [Name] — noticed you engaged with my post about [topic]. Do you deal with [related problem] in your work at [Company]? I've been building solutions for this in [niche] and curious if it's relevant to what you're working on.
+      </div>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-top:0.5rem;">Keep under 3 sentences. Ask a genuine question. Don't include links in the first message.</p>
+    </div>
+
+    <div class="card card-cyan">
+      <h3>DM Script 2 — Cold Connection Request Note</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: Sending a connection request to a potential client. LinkedIn allows ~300 character notes.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        Hi [Name] — I help [niche] businesses automate [specific task] with AI. I've been sharing workflows and case studies here that might be useful given your role at [Company]. Would love to connect.
+      </div>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-top:0.5rem;">After they accept: wait 24 hours, then send DM Script 1 or share your calculator/report with a brief note.</p>
+    </div>
+
+    <div class="card">
+      <h3>DM Script 3 — Following Up After No Reply</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: You sent an initial message 5–7 days ago and received no reply.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        Hi [Name] — following up on my last message. I built a new workflow last week that's specifically relevant to [their industry/role] — [one sentence description]. Worth sharing?
+      </div>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-top:0.5rem;">One follow-up only. If no reply after two messages, add them to your "nurture" list and engage with their content organically instead.</p>
+    </div>
+
+    <div class="card">
+      <h3>DM Script 4 — The Compliment + Question</h3>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.75rem;">Use when: The prospect posts content — react to it genuinely before reaching out.</p>
+      <div style="background: rgba(0,0,0,0.3); border-radius:8px; padding:1rem; font-size:0.82rem; font-family:monospace; color:#a5f3fc; line-height:1.7;">
+        Hi [Name] — your post about [specific topic they posted about] made me think. We're solving a similar problem for [niche] clients using [brief description of approach]. Curious how you're currently handling [specific aspect of their challenge]?
+      </div>
+      <p style="font-size:0.75rem; color:var(--text-muted); margin-top:0.5rem;">This works because it shows you read their content, not just their profile. The question at the end invites a reply without pressure.</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">The Discovery Call Structure</h2>
+  <p class="body">A discovery call's purpose is not to pitch your services. It's to diagnose the client's problem well enough to propose the right solution at the right price. The more you understand their situation, the more precisely you can price — and the more compelling your proposal will be.</p>
+
+  <div class="card" style="margin-bottom:1rem;">
+    <h3>The 20-Minute Discovery Call Framework</h3>
+    <div class="grid-2">
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Minutes 0–3: Context Setting</strong><span> — "Before I ask about your business, let me take 60 seconds to explain what I do and what we'll cover today." Give a 3-sentence overview. Set the agenda. This signals professionalism and puts the prospect at ease.</span></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Minutes 3–10: The Diagnosis</strong><span> — "Tell me about the [specific area — e.g., content production / lead follow-up / reporting] workflow at your business today." Listen. Take notes. Ask: "How long does that take per week?" and "Who's responsible for it?" These two questions tell you everything you need for pricing.</span></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Minutes 10–15: The Cost Conversation</strong><span> — "So if I understand correctly, [X task] is taking [Y hours/week] across [Z people]. Have you ever calculated what that costs the business annually?" Let them do the math or walk them through it. This is the moment they self-identify the problem's severity.</span></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Minutes 15–18: Solution Sketch</strong><span> — "Based on what you've described, here's what I'd build..." Give a 2–3 sentence sketch. Don't over-specify. Enough to show you understand their problem, not enough to give away the full solution for free.</span></div></div>
+        <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Minutes 18–20: Next Steps</strong><span> — "I'll send you a proposal by [specific date — always within 48 hours]. It'll include a scope, timeline, and investment. Does that work?" Always specify a date. Vague "I'll follow up" endings rarely convert.</span></div></div>
+      </div>
+      <div>
+        <div class="callout callout-stat"><strong>Conversion Insight</strong><p>Discovery calls that include a "cost of inaction" calculation (showing the annual cost of their current manual process) convert to proposals at ~60% vs. ~25% for calls without it (est.). People don't buy solutions — they buy escape from pain they've quantified.*</p></div>
+        <div class="callout callout-warn" style="margin-top:0.75rem;"><strong>Discovery Call Mistake</strong><p>Never give a price on the discovery call. "It depends on what we find in a deeper audit" is the correct response if asked for price. If you give a number before writing a proposal, you'll always anchor too low and regret it.</p></div>
+        <div class="callout callout-pro" style="margin-top:0.75rem;"><strong>Recording Tip</strong><p>Ask permission to record the call for "internal notes" using Loom or Otter.ai. Transcripts let you quote the client's own words back to them in the proposal — "As you mentioned, your team is spending 12 hours/week on X" — which dramatically increases proposal acceptance rates.</p></div>
+      </div>
+    </div>
+  </div>
+  <p class="footnote">* Conversion rate estimates are illustrative benchmarks. Track your own conversion rates from call to proposal and proposal to close, and optimize each stage independently.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 6: PORTFOLIO WEBSITE BLUEPRINT                -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="blueprint">
+  <div class="section-header">
+    <span class="section-number">06</span>
+    <div>
+      <div class="section-title">Portfolio Website Blueprint</div>
+      <div class="section-sub">The exact page structure, copy frameworks, and CTA strategy that converts visitors into discovery calls</div>
+    </div>
+  </div>
+
+  <p class="body">Your portfolio website is your highest-leverage asset. A well-structured site converts anonymous traffic into booked calls at 3–8× the rate of a generic agency website (est.). This blueprint covers every section you need, why it exists, and how to write the copy.</p>
+
+  <div class="grid-2" style="margin-bottom:1.5rem;">
+    <div>
+      <h2 class="inline-grad">Recommended Page Structure</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Section 1 — Hero (Above the Fold)</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Communicate WHO you serve, WHAT you do, and WHAT RESULT they get — in under 10 seconds.<br><strong style="color:var(--text);">Copy Framework:</strong> "[Verb]-ing [specific outcome] for [specific industry] using AI automation." Example: "Cutting content production costs by 60% for e-commerce brands using AI." <br><strong style="color:var(--text);">Visual:</strong> A short (15–30 sec) looping demo video or animated workflow diagram. Never a stock photo.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 2 — Social Proof Strip</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Establish instant credibility before the visitor reads anything else.<br><strong style="color:var(--text);">What to show:</strong> 5–8 client logos (or industry logos if pre-client), a publication mention, or a metric pill ("Trusted by 23 businesses across 4 countries"). If you have zero logos, show tool certifications (Make.com Partner, OpenAI API Developer) — they signal technical legitimacy.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 3 — Services (Max 3)</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Make it instantly clear what you deliver and what it costs (approximate).<br><strong style="color:var(--text);">Format:</strong> Three cards. Each has: service name, 1-line description, 3 included items, and a "Starting at $X/mo" anchor. Price anchoring increases qualified leads because price-insensitive buyers recognize the value and price-sensitive buyers self-qualify out — both outcomes save your time.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 4 — Featured Case Study</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Provide undeniable proof of results through a concrete story.<br><strong style="color:var(--text);">Format:</strong> Client industry (anonymized if needed) → problem (with specific numbers) → solution (brief, no jargon) → result (hard metrics). Headline = the result stat: "E-Commerce Brand Cuts Content Budget by 63% in 6 Weeks." This section alone is responsible for a significant share of inbound conversions.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 5 — Your Process (4 Steps)</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Reduce anxiety about working with a new/unfamiliar agency by making the engagement feel predictable and safe.<br><strong style="color:var(--text);">Standard 4-Step Process:</strong> (1) Discovery Call → (2) AI Audit & Strategy → (3) Build & Test → (4) Deploy & Optimize. Label each with a timeline ("Week 1", "Weeks 2–3", etc.). Specific timelines signal professional experience regardless of whether you've run 1 or 100 projects.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 6 — Testimonials / Social Proof</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Third-party validation of your claims.<br><strong style="color:var(--text);">Format:</strong> Headshot + name + role + company + quote that mentions a specific result. Video testimonials outperform text by ~34% (est.). If you have no client testimonials yet, use feedback from beta testers, colleagues, or free project recipients — label them as such. Fake testimonials destroy credibility permanently if discovered.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 7 — Tool Stack</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Signal technical credibility without overwhelming non-technical visitors.<br><strong style="color:var(--text);">Format:</strong> Logo grid of 8–12 tools you use with a 1-line "why" under each. This section speaks to technical buyers who are vetting your capabilities and want to see specific platform expertise. Include enterprise-grade tools (Claude API, Azure OpenAI, GCP Vertex AI) alongside accessible ones.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Section 8 — Primary CTA (Repeated)</h4>
+          <p><strong style="color:var(--text);">Goal:</strong> Convert visitors who have consumed enough content to be ready to act.<br><strong style="color:var(--text);">Best CTA for New Agencies:</strong> "Free AI Readiness Audit" or "Free 20-Minute Strategy Call." Low barrier (free), high value (specific + time-bounded). Repeat this CTA at minimum 4 times down the page: hero, after services, after case study, footer. One CTA throughout — never two competing offers on the same page.</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="card card-accent" style="margin-bottom:1rem;">
+        <h3>Hero Copy Frameworks</h3>
+        <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">Copy these templates and fill in your niche and result:</p>
+        <div class="callout callout-tip"><strong>Framework A — Outcome First</strong><p>"We help [niche] businesses [specific outcome] using AI automation. Without hiring a single additional employee."</p></div>
+        <div class="callout callout-stat"><strong>Framework B — Problem-Agitate</strong><p>"[Niche] businesses are losing [X hours/$/competitive edge] every week to manual [task]. We fix that with AI in under 30 days."</p></div>
+        <div class="callout callout-pro"><strong>Framework C — Credibility Lead</strong><p>"We've automated [X hours of work / Y workflows / Z tasks] for [niche] businesses. Here's what we can do for yours."</p></div>
+        <div class="callout callout-warn"><strong>Avoid</strong><p>"We're an AI agency specializing in cutting-edge solutions for your business needs." This says nothing. Every agency could write this. If your copy could apply to a competitor, delete it.</p></div>
+      </div>
+
+      <div class="card" style="margin-bottom:1rem;">
+        <h3>Conversion Funnel Visual</h3>
+        <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.75rem;">Where visitors drop off and how to retain them:</p>
+        <div class="funnel">
+          <div class="funnel-step" style="width:100%; background:rgba(124,58,237,0.35);">100% — Arrive at homepage</div>
+          <div class="funnel-step" style="width:88%; background:rgba(124,58,237,0.30);">88% — Scroll past hero (if headline is specific)</div>
+          <div class="funnel-step" style="width:71%; background:rgba(124,58,237,0.25);">71% — Read services section</div>
+          <div class="funnel-step" style="width:45%; background:rgba(124,58,237,0.20);">45% — Read case study</div>
+          <div class="funnel-step" style="width:22%; background:rgba(124,58,237,0.15);">22% — Click CTA (est. with strong offer)</div>
+          <div class="funnel-step" style="width:12%; background:rgba(6,182,212,0.25);">12% — Book a call (est.)</div>
+          <div class="funnel-step" style="width:6%; background:rgba(16,185,129,0.30);">6% — Become a client (est.)</div>
+        </div>
+        <p style="font-size:0.72rem; color:var(--text-muted); margin-top:0.5rem;">* Illustrative estimates based on agency marketing benchmarks. Optimize for each stage independently.</p>
+      </div>
+
+      <div class="card card-cyan">
+        <h3>Technical Stack Recommendations</h3>
+        <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+          <li><strong style="color:var(--text);">Framer</strong> — Best for a beautiful, fast, AI-forward design without coding. $20/mo. Responsive by default. Used by many top AI agencies.</li>
+          <li><strong style="color:var(--text);">Webflow</strong> — Most powerful if you want custom interactions. $23/mo. Steeper learning curve but full design control.</li>
+          <li><strong style="color:var(--text);">Carrd</strong> — For getting live in under 1 hour. $19/yr. Limited but it's better than nothing while you build your real site.</li>
+          <li><strong style="color:var(--text);">Custom HTML/CSS</strong> — Full control, zero cost, demonstrates technical skill. Slower to build but the portfolio signal is strong for technical buyers.</li>
+        </ul>
+        <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Priority</strong><p>Speed to launch beats perfection every time. A live Carrd site beats a perfect Framer site still in your drafts. Ship, then improve. Clients don't care about your CSS animations — they care about your case studies.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 7: 90-DAY CONTENT CALENDAR                    -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="calendar">
+  <div class="section-header">
+    <span class="section-number">07</span>
+    <div>
+      <div class="section-title">90-Day Content Calendar</div>
+      <div class="section-sub">Week-by-week execution plan across 3 phases: Foundation → Showcase → Authority</div>
+    </div>
+  </div>
+
+  <p class="body">The 90-day plan is structured around a simple principle: in Phase 1 you build, in Phase 2 you show, and in Phase 3 you teach. Each phase compounds on the previous one. Skipping Phase 1 makes Phase 3 impossible. Follow the sequence.</p>
+
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card"><h4>Phase 1 (Weeks 1–4)</h4><p style="font-size:0.82rem; color:var(--text-muted);">Foundation. Build your first 3 portfolio pieces, launch your website, establish posting cadence. Goal: 3 pieces live, consistent posting, first 100 followers.</p></div>
+    <div class="card"><h4>Phase 2 (Weeks 5–8)</h4><p style="font-size:0.82rem; color:var(--text-muted);">Showcase. Publish your biggest content pieces, engage aggressively, start outbound outreach. Goal: first 3 discovery calls, 500+ followers, one published case study.</p></div>
+    <div class="card"><h4>Phase 3 (Weeks 9–12)</h4><p style="font-size:0.82rem; color:var(--text-muted);">Authority. Become the go-to voice for AI in your niche. Publish your industry report, launch your chatbot, start your newsletter. Goal: 1,000+ followers, first paying client or advanced conversation.</p></div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Week</th>
+          <th>Theme</th>
+          <th>LinkedIn (3×/week)</th>
+          <th>Short-Form Video</th>
+          <th>Long-Form / Newsletter</th>
+          <th>Portfolio Piece to Build</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="phase-row"><td colspan="6">▶ PHASE 1 — FOUNDATION (Weeks 1–4)</td></tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 1</strong></td>
+          <td>Introduction & Positioning</td>
+          <td>① Personal intro post (who you are, what you're building) ② "Why I left [old career] for AI" story ③ Tool of the week: what it does and why you use it</td>
+          <td>30-sec: "The one AI tool I use every single day" — screen recording + voiceover</td>
+          <td>Write your "State of AI in [Niche] 2025" research notes. First 500 words.</td>
+          <td>Portfolio Website — launch a live Carrd or Framer page with your headline, one service, and a Calendly link.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 2</strong></td>
+          <td>Workflow Demonstration</td>
+          <td>① Before/after automation post (screenshot format) ② "5 tasks AI handles for me now" list post ③ Reaction/take on an AI news story in your niche</td>
+          <td>60-sec: First Before/After transformation video — one automation, timer overlay, result</td>
+          <td>Newsletter issue #1: "This week I automated [X]. Here's the 5-step workflow." Publish on LinkedIn Article + email if list exists.</td>
+          <td>Workflow Automation Diagram — design one complete automation pipeline for your target niche in Whimsical. Export as PNG.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 3</strong></td>
+          <td>Tool Education</td>
+          <td>① Tool comparison post: "n8n vs. Zapier vs. Make — which is right for SMBs?" ② Screenshot of a real workflow you built ③ "Question I get asked most about AI automation" answer post</td>
+          <td>60-sec: "I built X in 20 minutes" — pick a simple build, time-lapse recording</td>
+          <td>YouTube tutorial draft: outline the 15-minute "How I automated [task] for [niche]" video. Record if ready.</td>
+          <td>LinkedIn Carousel #1 — "5 AI workflows for [niche] businesses" — 10-slide Canva carousel PDF.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 4</strong></td>
+          <td>Credibility Building</td>
+          <td>① Behind-the-scenes post: "Building a spec project for a [niche] business" ② Results post: share the workflow diagram + stats ③ Engagement post: poll or "which would you automate first?"</td>
+          <td>90-sec: Workflow diagram walkthrough — screen record yourself explaining your Whimsical diagram</td>
+          <td>Publish YouTube Tutorial (if recorded in Week 3). Or publish a LinkedIn Article: "The complete guide to automating [task] for [niche]."</td>
+          <td>Time-Saved Calculator — build the HTML/JS ROI calculator and embed on your website. Test it. Post screenshot on LinkedIn.</td>
+        </tr>
+
+        <tr class="phase-row"><td colspan="6">▶ PHASE 2 — SHOWCASE (Weeks 5–8)</td></tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 5</strong></td>
+          <td>Social Proof Introduction</td>
+          <td>① Share your calculator and the "biggest result it showed" ② Post the industry report teaser: "I've been researching AI in [niche] for a month. Here's what I found." ③ Contrarian take: "The AI tool everyone recommends that I actually don't use"</td>
+          <td>60-sec: Screen recording of someone using your calculator — show the result number</td>
+          <td>Start writing the Industry Report. Complete chapters 1–2. Set up Gumroad or ConvertKit landing page for the free download.</td>
+          <td>Free AI Readiness Audit — build the Typeform or Tally assessment with 10 questions and scoring logic.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 6</strong></td>
+          <td>Deep Dive Case Study</td>
+          <td>① Publish mini-case study thread: "I built X for a [niche] business. Here's the whole story." ② Share the "Audit" tool and offer it free ③ Engagement post: "The #1 mistake [niche] businesses make with AI"</td>
+          <td>2-min: First AI Agent Demo — record your agent completing a task autonomously</td>
+          <td>Newsletter issue #3: "The case study — what I built, what worked, what failed." Raw and transparent.</td>
+          <td>First proper Case Study document — write up your spec project as a real case study PDF. Include problem, solution, tools used, estimated result.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 7</strong></td>
+          <td>Outbound + Referral</td>
+          <td>① Post the agent demo video ② Share your case study PDF publicly: "Free case study — how I automated [X] for [niche]" ③ Behind-the-scenes: "What my week actually looks like building AI solutions"</td>
+          <td>90-sec: Behind-the-scenes vlog clip — one honest, unfiltered moment from your week</td>
+          <td>Direct outreach: use your calculator and audit results to personalize 10 outreach messages to potential clients in your niche.</td>
+          <td>LinkedIn Carousel #2 — "The AI Agent demo — what it does and how it works." Turn your demo video into a carousel explaining each step.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 8</strong></td>
+          <td>Authority Positioning</td>
+          <td>① "Hot take" post on a trending AI story in your niche ② Tool tutorial post: step-by-step setup of one tool you love ③ Social proof: "Someone used my calculator and booked a call. Here's what happened."</td>
+          <td>60-sec: "I tested [new AI tool]. Here's my honest verdict in 60 seconds."</td>
+          <td>Publish the Industry Report on Gumroad (free) and post it on LinkedIn: "I spent 20 hours writing this report. It's free. Here's the link."</td>
+          <td>Chatbot Demo — build and embed the live chatbot on your portfolio site. This is your Week 8 "big launch."</td>
+        </tr>
+
+        <tr class="phase-row"><td colspan="6">▶ PHASE 3 — AUTHORITY (Weeks 9–12)</td></tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 9</strong></td>
+          <td>Industry Report Launch</td>
+          <td>① Industry Report announcement — big LinkedIn post with 5 key findings ② Share one surprising data point from the report ③ "The question I hear most from [niche] business owners about AI" — answer it fully</td>
+          <td>2-min: "5 things I learned from writing the [niche] AI report" — camera-facing or slides video</td>
+          <td>Pitch the report to 5 industry newsletters or associations as a free resource for their audience. One acceptance = 500+ new leads.</td>
+          <td>Chatbot Refinement — add a second conversation path to your chatbot based on what visitors have been asking. Update portfolio with new screenshots.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 10</strong></td>
+          <td>Education & Community</td>
+          <td>① "The 3 AI tools every [niche] business should implement first (and in this order)" ② Comment on 10 posts from potential clients in your niche per day this week ③ Share a "reader question" post: someone asked you X, here's your full answer</td>
+          <td>3-min: Full YouTube tutorial — "How to automate [specific task] for [niche] — step by step"</td>
+          <td>Newsletter issue #6: "90 days building an AI agency. What I've learned, what worked, what didn't." Total transparency builds enormous trust.</td>
+          <td>Second Case Study — by now you should have had at least one free or paid engagement. Document it. If not, complete a second spec project and document it.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 11</strong></td>
+          <td>Conversion Focus</td>
+          <td>① Offer post: "Free AI audit for [niche] businesses — booking 5 this week" ② Share results from an audit you've done (anonymized) ③ Urgency post: "Why the window for first-mover advantage in [niche] AI is closing faster than you think"</td>
+          <td>90-sec: "What a free AI audit looks like — here's exactly what I cover in 20 minutes"</td>
+          <td>Build your first email nurture sequence: 3-email sequence triggered by calculator submission or report download. Use Mailchimp or ConvertKit.</td>
+          <td>Updated Portfolio Website — add all portfolio pieces, both case studies, the chatbot, the calculator, and the report download as one cohesive site.</td>
+        </tr>
+        <tr>
+          <td><strong style="color:var(--text);">Week 12</strong></td>
+          <td>90-Day Launch Post</td>
+          <td>① The big "90-day recap" post: what you built, what you learned, your numbers (followers, DMs, calls booked) ② Client or prospect shoutout post ③ Next 90 days: what you're building next (creates anticipation)</td>
+          <td>5-min: "90 days building an AI agency from scratch — my honest results" — camera-facing vlog. This is your most personal and potentially most viral piece.</td>
+          <td>Twitter/X mega-thread: "Everything I learned building an AI agency in 90 days." 15-tweet thread. This is your most shareable long-form piece and should include all your best insights.</td>
+          <td>Full Portfolio Launch — announce the complete portfolio publicly. This is Day 90. Everything you've built is now live, linked, and featured on your website. Start paid outreach or ads with the portfolio as proof.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-tip" style="margin-top:1.5rem;">
+    <strong>Consistency Rule</strong>
+    <p>3 LinkedIn posts per week is non-negotiable. Miss a day, don't try to catch up — just continue. Missing one week and then posting 10 posts to compensate destroys the consistency signal that drives algorithmic distribution. Compound growth in audience requires consistent inputs over time, not sporadic bursts.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 8: TOOLS & RESOURCES                          -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="tools">
+  <div class="section-header">
+    <span class="section-number">08</span>
+    <div>
+      <div class="section-title">Tools & Resources</div>
+      <div class="section-sub">The vetted stack for content creation, portfolio building, AI delivery, and analytics — with pricing as of 2025</div>
+    </div>
+  </div>
+
+  <p class="body">Start with 3 tools. Master them before adding more. The agencies that win are not the ones with the most tools — they're the ones who extract the most value from the fewest tools. Every tool below has been selected for reliability, ROI, and availability to a solo founder or small team.</p>
+
+  <h2 class="inline-grad">AI Content Generation</h2>
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card">
+      <h3>Claude (Anthropic)</h3>
+      <span class="badge badge-green">Recommended #1</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: long-form content, nuanced writing, instruction-following, coding assistance. Claude 3.5 Sonnet has best-in-class writing quality for marketing copy and technical documentation. API pricing: ~$3/$15 per million tokens (input/output, as of 2025).</p>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Use For</strong><p>Writing case studies, industry reports, email sequences, chatbot knowledge bases, and blog posts. Its ability to match brand voice is unmatched for sustained content work.</p></div>
+    </div>
+    <div class="card">
+      <h3>ChatGPT-4o (OpenAI)</h3>
+      <span class="badge badge-blue">Industry Standard</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: research, ideation, image generation (DALL-E 3 integration), client-facing demos (clients recognize the name). GPT-4o multimodal capabilities useful for analyzing images and documents. $20/mo (Plus) or API-based ($5/$15 per million tokens).</p>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Use For</strong><p>Client demos, ideation sessions, image generation, and workflows where client familiarity with the brand name adds credibility.</p></div>
+    </div>
+    <div class="card">
+      <h3>Perplexity Pro</h3>
+      <span class="badge badge-purple">Research Essential</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: real-time research with citations. Critical for writing accurate industry reports, finding statistics, and staying current on AI trends. Replaces hours of manual Google research. $20/mo. Always verify outputs — AI-cited stats still need human verification.</p>
+      <div class="callout callout-tip" style="margin-top:0.75rem;"><strong>Use For</strong><p>Industry report research, competitive intelligence, finding recent stats and citations for client proposals.</p></div>
+    </div>
+    <div class="card">
+      <h3>Jasper</h3>
+      <span class="badge badge-amber">Agency-Grade</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: brand voice training, team workflows, enterprise clients who want structured content at scale. More expensive than raw API access but better for non-technical clients who want to self-operate post-handoff. Starting at $49/mo.</p>
+    </div>
+    <div class="card">
+      <h3>Copy.ai</h3>
+      <span class="badge badge-blue">GTM Workflows</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: go-to-market content workflows, sales copy, and email sequences. Strong template library for common marketing use cases. Free tier available; Pro starts at $49/mo. Better for delivery to clients who need structured repeatable outputs.</p>
+    </div>
+    <div class="card">
+      <h3>ElevenLabs</h3>
+      <span class="badge badge-red">Category Leader</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: AI voiceovers, audio content, podcast production, video narration. Produces near-human voice quality. 1B+ voices generated. Free tier (10,000 chars/mo), Starter $5/mo, Creator $22/mo. Essential for any agency doing video or audio content.</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">Video & Visual Production</h2>
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card">
+      <h3>RunwayML Gen-3 Alpha</h3>
+      <span class="badge badge-red">Best Video AI</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Leading text-to-video and video-to-video AI model. Best for: B-roll generation, product visualizations, concept videos. 5 free credits on signup, then ~$15/mo Standard. Quality has improved dramatically — usable in commercial projects as of 2025.</p>
+    </div>
+    <div class="card">
+      <h3>HeyGen</h3>
+      <span class="badge badge-amber">Avatar Videos</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best for: AI avatar spokesperson videos, scalable video personalization, multilingual video translation. Used by 50,000+ businesses (est.). Free tier: 1 video/mo. Creator $29/mo. Produces studio-quality talking-head videos in minutes — transformative for agencies producing video at scale.</p>
+    </div>
+    <div class="card">
+      <h3>Midjourney v6</h3>
+      <span class="badge badge-purple">Image Standard</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Best-in-class image generation for marketing assets, social media visuals, concept illustrations. 16M+ active users. Basic $10/mo, Standard $30/mo. Operates in Discord — use a personal server for organization. For client deliverables, Firefly may be preferable for commercial licensing clarity.</p>
+    </div>
+    <div class="card">
+      <h3>Adobe Firefly</h3>
+      <span class="badge badge-blue">Commercial Safe</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Adobe's AI image suite. Commercially safe (trained on licensed content). Integrates directly into Photoshop and Express. Best for clients who need legally clean AI imagery for advertising. Included with Creative Cloud subscription.</p>
+    </div>
+    <div class="card">
+      <h3>CapCut</h3>
+      <span class="badge badge-green">Free Video Editor</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Free, powerful video editor with AI features (auto-captions, smart cut, background removal). Ideal for editing short-form content, adding overlays, and creating Before/After videos. Free tier covers 95% of social media content needs.</p>
+    </div>
+    <div class="card">
+      <h3>Canva Pro</h3>
+      <span class="badge badge-blue">Design Essential</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Carousel posts, report design, proposal templates, social media assets. AI features (Magic Write, Magic Design) speed up production. $15/mo. If you're producing client-facing documents and don't have a design background, Canva Pro pays for itself in hours saved on the first project.</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">Automation & Agent Building</h2>
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card card-accent">
+      <h3>n8n</h3>
+      <span class="badge badge-green">Recommended #1</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Open-source workflow automation with native AI nodes (Claude, GPT-4, Gemini integrations). Self-host free, cloud starts at $20/mo. More powerful than Zapier for complex AI agent workflows. Steep learning curve but enormous capability ceiling — the best investment of time for an AI automation agency.</p>
+    </div>
+    <div class="card">
+      <h3>Make.com</h3>
+      <span class="badge badge-blue">SMB Favorite</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Visual workflow builder easier than n8n but less powerful. 1,000+ integrations. Free tier available, Core $9/mo. Best for: client deliverables where the client will maintain the workflow themselves — the visual interface is less intimidating than n8n for non-technical clients.</p>
+    </div>
+    <div class="card">
+      <h3>Zapier</h3>
+      <span class="badge badge-amber">Most Integrations</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">7,000+ app integrations — the broadest ecosystem. Best for: connecting legacy tools that n8n doesn't support yet, quick client demos. More expensive than Make.com at scale (Starter $19.99/mo). AI features added in 2024 but less capable than n8n's native AI nodes.</p>
+    </div>
+    <div class="card">
+      <h3>Voiceflow</h3>
+      <span class="badge badge-purple">Chatbot Builder</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Visual chatbot and AI agent builder. Best for: building client-facing chatbots quickly, portfolio demos, customer service automation. Free tier: 2 agents. Pro $50/mo. Connects to any LLM. Used by agencies at all scales for rapid chatbot prototyping and delivery.</p>
+    </div>
+    <div class="card">
+      <h3>Claude API (Anthropic)</h3>
+      <span class="badge badge-green">Core Engine</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Direct API access to Claude models for building custom AI agents, tools, and workflows. Use when you need maximum control and customization that no-code tools can't provide. Pay-per-use. Essential for building portfolio chatbots, audit tools, and complex agent systems.</p>
+    </div>
+    <div class="card">
+      <h3>Botpress</h3>
+      <span class="badge badge-blue">Advanced Bots</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Open-source conversational AI platform. More developer-friendly than Voiceflow. Best for: complex chatbots with custom logic, enterprise clients who need on-premise deployment. Free self-hosted, cloud starts at $495/mo (enterprise-focused).</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">Analytics, SEO & Distribution</h2>
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card">
+      <h3>Surfer SEO</h3>
+      <span class="badge badge-blue">Content SEO</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">AI-powered content optimization for SEO. Analyzes top-ranking pages and tells you exactly what to include to rank. Essential for writing the Industry Report and blog content. $99/mo. Pays for itself if even one piece of content generates an inbound lead.</p>
+    </div>
+    <div class="card">
+      <h3>Taplio</h3>
+      <span class="badge badge-purple">LinkedIn Growth</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">LinkedIn-specific scheduling, analytics, and AI post generation tool. Best for: tracking which posts drive profile views and follows, identifying top-performing content formats for your niche. $59/mo. Recommended once you're posting consistently and want data to optimize.</p>
+    </div>
+    <div class="card">
+      <h3>Buffer</h3>
+      <span class="badge badge-green">Free Scheduler</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Social media scheduling across LinkedIn, Instagram, Twitter/X, TikTok. Free tier: 3 channels, 10 scheduled posts. Batch-schedule a full week of posts in one session. Essential for maintaining consistency without daily manual posting.</p>
+    </div>
+    <div class="card">
+      <h3>ConvertKit / Kit</h3>
+      <span class="badge badge-amber">Newsletter</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Email marketing built for creators. Free up to 10,000 subscribers. Best for: lead magnet delivery, nurture sequences, newsletter. Automation features allow you to build the "calculator → email sequence → call offer" pipeline described in Section 4 without code.</p>
+    </div>
+    <div class="card">
+      <h3>Loom</h3>
+      <span class="badge badge-blue">Screen Recording</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Async video recording and sharing. Free tier: 25 videos, 5 min each. Paid: $12.50/mo. Essential for: recording portfolio demos, sending personalized video outreach to prospects (significantly higher response rate than text email), documenting client deliverables.</p>
+    </div>
+    <div class="card">
+      <h3>Tally.so</h3>
+      <span class="badge badge-green">Free Forms</span>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Beautiful form builder with conditional logic. Free for unlimited forms. Best for: building the AI Readiness Audit from Idea 7, client onboarding questionnaires, lead capture. Cleaner design than Typeform's free tier. Integrates with Make.com and Zapier natively.</p>
+    </div>
+  </div>
+
+  <div class="callout callout-stat" style="margin-bottom:1.5rem;">
+    <strong>The $150/Month Starter Stack</strong>
+    <p>You can run a full AI agency with a complete content and delivery operation for approximately $150/month: Claude.ai Pro ($20) + n8n Cloud ($20) + Canva Pro ($15) + ConvertKit free tier ($0) + CapCut free ($0) + Buffer free ($0) + Perplexity Pro ($20) + Voiceflow Pro ($50) + Loom Starter ($0) + Tally free ($0) + Midjourney Basic ($10) = $135/mo. Everything else is free tier or one-time purchases. The constraint is not budget — it's time and focus.*</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card card-cyan">
+      <h3>Learning Resources (Free)</h3>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem;">
+        <li><strong style="color:var(--text);">n8n Documentation</strong> — docs.n8n.io — the best automation learning resource available</li>
+        <li><strong style="color:var(--text);">Anthropic Cookbook</strong> — github.com/anthropics/anthropic-cookbook — real-world Claude implementation patterns</li>
+        <li><strong style="color:var(--text);">AI Jason (YouTube)</strong> — hands-on AI agent tutorials; highly practical</li>
+        <li><strong style="color:var(--text);">Liam Ottley (YouTube)</strong> — AI agency business model breakdowns and case studies</li>
+        <li><strong style="color:var(--text);">Ben's Bites Newsletter</strong> — daily AI news digest; essential for staying current</li>
+        <li><strong style="color:var(--text);">The Rundown AI Newsletter</strong> — 750K+ subscribers; covers tools and trends</li>
+        <li><strong style="color:var(--text);">r/AIAgents (Reddit)</strong> — community for AI agent builders; real technical discussions</li>
+        <li><strong style="color:var(--text);">Indie Hackers</strong> — indiehackers.com — AI agency founders documenting their journey</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Communities to Join</h3>
+      <ul style="font-size:0.82rem; color:var(--text-muted); padding-left:1.2rem; margin-bottom:0.75rem;">
+        <li><strong style="color:var(--text);">Skool Communities</strong> — Multiple AI agency communities with 10K+ members each; access to peers at every stage</li>
+        <li><strong style="color:var(--text);">AIpreneurs (Circle)</strong> — Premium AI business community; higher quality discussions, higher price</li>
+        <li><strong style="color:var(--text);">n8n Community Forum</strong> — community.n8n.io — technical help from expert automators</li>
+        <li><strong style="color:var(--text);">Make.com Community</strong> — community.make.com — same but for Make workflows</li>
+        <li><strong style="color:var(--text);">LinkedIn Creator Accelerator</strong> — LinkedIn's own program for growing creator presence; apply if eligible</li>
+      </ul>
+      <div class="callout callout-pro"><strong>Community Strategy</strong><p>Don't join communities to sell. Join to learn and help others. The agencies that grow fastest through communities are the ones giving the most value — answering questions, sharing workflows, posting findings. Your reputation precedes your pitch.</p></div>
+    </div>
+  </div>
+
+  <p class="footnote">All tool pricing listed as of 2025 and subject to change. Always verify current pricing on the vendor's website before committing to a tool or quoting clients. Free tier availability also changes frequently. * Monthly cost estimate based on publicly available pricing; actual costs vary by usage volume.</p>
+</section>
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 9: KPIs & PERFORMANCE TRACKING                -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="kpis">
+  <div class="section-header">
+    <span class="section-number">09</span>
+    <div>
+      <div class="section-title">KPIs & Measuring What Works</div>
+      <div class="section-sub">The metrics that tell you whether your portfolio and content strategy are actually generating revenue — and what to do when they're not</div>
+    </div>
+  </div>
+
+  <p class="body">Most new agency founders track vanity metrics (follower count, post impressions) instead of revenue-predictive metrics (discovery calls booked, proposal conversion rate, lead source). This section defines the 15 KPIs that matter, what healthy benchmarks look like (est.), and what action to take when a metric is off.</p>
+
+  <h2 class="inline-grad">Content Marketing KPIs</h2>
+  <div class="grid-3" style="margin-bottom:1.5rem;">
+    <div class="card">
+      <h4>LinkedIn Post Save Rate</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--green); font-weight:600;">&gt;3% of impressions</span></div>
+      <div class="meter"><div class="meter-fill" style="width:70%; background: linear-gradient(90deg, var(--green), #34d399);"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Saves are the strongest signal that content was genuinely useful (not just entertaining). A save rate above 3% of impressions indicates content your audience wants to reference again. Below 1% — the content is being scrolled past, not absorbed. Fix: add more specific actionable data, checklists, or templates.</p>
+    </div>
+    <div class="card">
+      <h4>Profile-to-Follower Conversion</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--amber); font-weight:600;">&gt;15% of profile visits</span></div>
+      <div class="meter"><div class="meter-fill" style="width:55%; background: linear-gradient(90deg, var(--amber), #fbbf24);"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">When a post goes viral, strangers visit your profile. If they don't follow, your headline or profile isn't compelling enough. Optimize your LinkedIn headline to match your best-performing post topic. Include a clear "Follow me for [content type]" in your profile summary.</p>
+    </div>
+    <div class="card">
+      <h4>Content-to-DM Conversion</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--purple-light); font-weight:600;">&gt;0.5% of post reach</span></div>
+      <div class="meter"><div class="meter-fill" style="width:45%;"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Out of every 1,000 people who see a post, at least 5 should DM you if the content is correctly targeted. Below 0.5%: your audience doesn't match your niche target, or your content isn't specific enough to trigger "I need this for my business" reactions.</p>
+    </div>
+    <div class="card">
+      <h4>Calculator / Tool Completion Rate</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--green); font-weight:600;">&gt;60% of visitors</span></div>
+      <div class="meter"><div class="meter-fill" style="width:60%; background: linear-gradient(90deg, var(--green), #34d399);"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">If visitors arrive at your calculator page but don't complete it, the form is too long, too confusing, or the value proposition isn't clear enough above the fold. Keep the calculator to 4 inputs maximum. Show a preview of the output format before asking for inputs.</p>
+    </div>
+    <div class="card">
+      <h4>Report Download-to-Email Conversion</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--cyan); font-weight:600;">&gt;40% of landing page visits</span></div>
+      <div class="meter"><div class="meter-fill" style="width:40%; background: linear-gradient(90deg, var(--cyan), #67e8f9);"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">A 40%+ conversion on a free report landing page indicates strong product-market fit for your niche targeting. Below 20%: the headline doesn't match the niche's most urgent pain point. A/B test two different value propositions before changing the report itself.</p>
+    </div>
+    <div class="card">
+      <h4>YouTube Video CTR</h4>
+      <div class="meter-label"><span>Target</span><span style="color:var(--amber); font-weight:600;">&gt;5% from search</span></div>
+      <div class="meter"><div class="meter-fill" style="width:50%; background: linear-gradient(90deg, var(--amber), #fbbf24);"></div></div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Click-through rate on YouTube thumbnail + title. Industry benchmark for niche tutorial content: 4–8%. Below 4%: test a different thumbnail style (before/after split is highest CTR for automation content) or rewrite the title to front-load the result, not the method.</p>
+    </div>
+  </div>
+
+  <h2 class="inline-grad">Pipeline & Revenue KPIs</h2>
+  <div class="grid-2" style="margin-bottom:1.5rem;">
+    <div class="card card-accent">
+      <h3>The 5-Stage Pipeline Funnel</h3>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.75rem;">Track conversion rates between every stage. The weakest link is where to focus your attention this week.</p>
+      <div style="display:flex; flex-direction:column; gap:0.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(124,58,237,0.15); border-radius:8px; padding:0.6rem 0.9rem;">
+          <span style="font-size:0.82rem; color:var(--text);">Awareness (content reach)</span>
+          <span class="badge badge-purple">Top of Funnel</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(124,58,237,0.12); border-radius:8px; padding:0.6rem 0.9rem;">
+          <span style="font-size:0.82rem; color:var(--text);">Engagement (DMs, profile visits, downloads)</span>
+          <span style="font-size:0.75rem; color:var(--text-muted);">~3–8% of reach</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(124,58,237,0.09); border-radius:8px; padding:0.6rem 0.9rem;">
+          <span style="font-size:0.82rem; color:var(--text);">Discovery Calls booked</span>
+          <span style="font-size:0.75rem; color:var(--text-muted);">~10–20% of engaged</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(6,182,212,0.1); border-radius:8px; padding:0.6rem 0.9rem;">
+          <span style="font-size:0.82rem; color:var(--text);">Proposals sent</span>
+          <span style="font-size:0.75rem; color:var(--text-muted);">~70–85% of calls</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(16,185,129,0.12); border-radius:8px; padding:0.6rem 0.9rem;">
+          <span style="font-size:0.82rem; color:var(--text);">Closed (client)</span>
+          <span class="badge badge-green">~30–50% of proposals</span>
+        </div>
+      </div>
+      <p style="font-size:0.72rem; color:var(--text-muted); margin-top:0.5rem;">* Benchmarks for well-executed niche agency outreach. Track yours weekly in a simple spreadsheet.</p>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:1rem;">
+        <h3>Monthly Revenue Targets by Phase</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Month</th><th>Target MRR</th><th>How</th></tr></thead>
+            <tbody>
+              <tr><td>1–2</td><td style="color:var(--text);">$0 — Learning</td><td>Build portfolio, post daily, audit for free</td></tr>
+              <tr><td>3</td><td style="color:var(--text);">$1,500–$3,000</td><td>First paid project from outreach or inbound</td></tr>
+              <tr><td>4–5</td><td style="color:var(--text);">$3,000–$6,000</td><td>2nd project + first retainer conversion</td></tr>
+              <tr><td>6</td><td style="color:var(--text);">$6,000–$10,000</td><td>3 retainer clients at $2K–$3K/mo</td></tr>
+              <tr><td>9</td><td style="color:var(--text);">$10,000–$15,000</td><td>5 retainers + upsells on existing clients</td></tr>
+              <tr><td>12</td><td style="color:var(--text);">$15,000–$25,000</td><td>Mix of retainers + larger project engagements</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="callout callout-stat">
+        <strong>The One Metric That Predicts Everything</strong>
+        <p>Number of discovery calls per week is the single most predictive metric for agency revenue at the early stage. 2 calls/week at 40% close rate = 0.8 new clients/week. 10 calls/week = 4 new clients/week. Everything else — content quality, portfolio depth, pricing — improves conversion rate. But the number of calls is determined purely by outreach volume. Both matter. Neither is optional.*</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout callout-pro">
+    <strong>Weekly Review Template (15 minutes every Friday)</strong>
+    <ul>
+      <li>Content: How many posts this week? What was the best-performing post? Why did it work?</li>
+      <li>Leads: How many new DMs or inbound inquiries? Where did they come from?</li>
+      <li>Pipeline: How many calls booked, proposals sent, proposals accepted this week?</li>
+      <li>Revenue: Any new MRR added or lost? What's total MRR now?</li>
+      <li>Action: What one change will I make next week based on this data?</li>
+    </ul>
+  </div>
+  <p class="footnote">* All conversion rate benchmarks are estimates for well-executed AI agency businesses in niche markets. Your results will vary based on niche selection, outreach quality, and portfolio depth.</p>
+</section>
+
+</div><!-- end .page -->
+
+<!-- ══════════════════════════════════════════════════════ -->
+<!-- SECTION 10: QUICK-START CHECKLIST                     -->
+<!-- ══════════════════════════════════════════════════════ -->
+<section id="checklist">
+  <div class="section-header">
+    <span class="section-number">10</span>
+    <div>
+      <div class="section-title">Your First 30 Days — Quick-Start Checklist</div>
+      <div class="section-sub">The exact sequence of actions to take in your first month. Do these in order. Skip none.</div>
+    </div>
+  </div>
+
+  <p class="body">Every section of this guide contains weeks of work. This checklist distills the highest-leverage actions into a 30-day sprint. Complete these and you will have a live portfolio, an active content presence, and your first inbound leads — regardless of your starting experience level.</p>
+
+  <div class="grid-2">
+    <div>
+      <h2 class="inline-grad">Week 1 — Foundation</h2>
+      <div class="card" style="margin-bottom:1rem;">
+        <ul style="font-size:0.875rem; color:var(--text-muted); list-style:none; padding:0;">
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Choose your niche (one industry, not "all businesses")</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Update your LinkedIn headline to reflect your niche ("AI Automation for [Niche] Businesses")</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Launch a minimum viable portfolio website (Carrd, Framer, or custom HTML) with your headline and a Calendly link</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Set up your tool stack: n8n or Make.com + Claude/OpenAI API access + Canva + CapCut + ConvertKit</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Join 2 communities relevant to your target niche. Listen for 3 days before posting.</span></li>
+          <li style="padding:0.4rem 0; display:flex; gap:0.75rem;"><span style="color:var(--green); flex-shrink:0;">✓</span><span>Write and post your "Introduction" LinkedIn post (who you are, what you're building, who you help)</span></li>
+        </ul>
+      </div>
+
+      <h2 class="inline-grad">Week 2 — First Portfolio Pieces</h2>
+      <div class="card" style="margin-bottom:1rem;">
+        <ul style="font-size:0.875rem; color:var(--text-muted); list-style:none; padding:0;">
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--cyan); flex-shrink:0;">✓</span><span>Build one automation workflow relevant to your niche (before/after demo material)</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--cyan); flex-shrink:0;">✓</span><span>Record and edit a 60-second Before/After video of the automation. Post to LinkedIn.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--cyan); flex-shrink:0;">✓</span><span>Design one Workflow Automation Diagram for your niche in Whimsical. Export as PNG.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--cyan); flex-shrink:0;">✓</span><span>Post the diagram on LinkedIn: "I mapped out the complete AI lead qualification system for [niche] businesses. Save this."</span></li>
+          <li style="padding:0.4rem 0; display:flex; gap:0.75rem;"><span style="color:var(--cyan); flex-shrink:0;">✓</span><span>Outline your Industry Report. Write the first two chapters. Don't publish yet — finish it in Week 4.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <h2 class="inline-grad">Week 3 — Tools & Outreach</h2>
+      <div class="card" style="margin-bottom:1rem;">
+        <ul style="font-size:0.875rem; color:var(--text-muted); list-style:none; padding:0;">
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Build and embed the Time-Saved Calculator on your portfolio website</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Post a screenshot of the calculator showing a compelling result on LinkedIn</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Create your first LinkedIn Carousel (10 slides): "5 AI workflows for [niche] businesses"</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Send 10 personalized outreach messages using Template 1 (Calculator Hook) or Template 4 (Audit Offer)</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Write and post a Twitter/X thread on a specific AI workflow relevant to your niche</span></li>
+          <li style="padding:0.4rem 0; display:flex; gap:0.75rem;"><span style="color:var(--purple-light); flex-shrink:0;">✓</span><span>Connect with 20 potential clients on LinkedIn. Use DM Script 2 with connection requests.</span></li>
+        </ul>
+      </div>
+
+      <h2 class="inline-grad">Week 4 — Launch & First Calls</h2>
+      <div class="card">
+        <ul style="font-size:0.875rem; color:var(--text-muted); list-style:none; padding:0;">
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Finish and publish your Industry Report. Post the announcement on LinkedIn.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Build the AI Readiness Audit in Tally.so. Share it in your outreach and in the niche communities.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Follow up on Week 3 outreach messages. Send Template 3 (follow-up) to non-responders.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Conduct your first discovery call(s). Use the 20-minute framework from Section 5C.</span></li>
+          <li style="padding:0.4rem 0; border-bottom:1px solid var(--border); display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Send at least one proposal. Use the value-based pricing framework — price by ROI, not hours.</span></li>
+          <li style="padding:0.4rem 0; display:flex; gap:0.75rem;"><span style="color:var(--amber); flex-shrink:0;">✓</span><span>Do your first weekly KPI review. Record your baseline metrics for every category in Section 9.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout callout-stat" style="margin-top:1.5rem;">
+    <strong>The Most Important Mindset Shift</strong>
+    <p>You are not building a portfolio so you can eventually start getting clients. You are building a portfolio because creating each piece teaches you something, proves something, and opens a conversation. The portfolio is not a gate you pass through before success — it IS the work. Every piece you publish, share, and iterate on compounds. The agencies that fail are the ones that spend six months "getting ready" to launch. The ones that win launch something every week, no matter how small. Start today.*</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2 class="inline-grad">Frequently Asked Questions</h2>
+  <div class="grid-2" style="margin-top:1rem;">
+    <div class="card"><h4>Q: Do I need technical skills to start an AI agency?</h4><p style="font-size:0.82rem; color:var(--text-muted);">No-code tools (Make.com, Voiceflow, Tally) let you build impressive AI systems without writing code. However, learning basic JavaScript and API concepts within 3–6 months will unlock significantly higher-value projects and higher margins. Start without code; graduate to code when clients demand it.</p></div>
+    <div class="card"><h4>Q: How long before my first paying client?</h4><p style="font-size:0.82rem; color:var(--text-muted);">With focused outreach (10+ messages/week), consistent posting (3×/week), and the free audit offer, most practitioners report their first paid engagement within 4–8 weeks. The timeline shortens dramatically if you're targeting a niche where you have existing relationships or domain knowledge.</p></div>
+    <div class="card"><h4>Q: Should I niche down immediately or stay general?</h4><p style="font-size:0.82rem; color:var(--text-muted);">Niche down from day one. "AI agency for everyone" is not a positioning — it's the absence of one. The narrower your niche, the faster your portfolio content ranks in search, the more relevant your outreach feels, and the higher your close rate. You can always expand after you dominate a niche.</p></div>
+    <div class="card"><h4>Q: What if my AI agent demos break or fail?</h4><p style="font-size:0.82rem; color:var(--text-muted);">Never demo live in a sales context until the agent has run successfully 20+ times in identical conditions. For portfolio content, always pre-record and edit. Build robust error handling with fallbacks for every client-facing deployment. Failures erode trust faster than any competitor can — robustness is your #1 technical priority.</p></div>
+    <div class="card"><h4>Q: How do I handle clients who ask for ongoing maintenance?</h4><p style="font-size:0.82rem; color:var(--text-muted);">Price it in from the start. For every automation you deploy, offer a maintenance retainer: $300–$800/month depending on complexity. Automations break when APIs change, models update, or the client changes their processes. Proactive maintenance agreements protect the client and give you predictable recurring revenue simultaneously.</p></div>
+    <div class="card"><h4>Q: What's the single highest-ROI action in month 1?</h4><p style="font-size:0.82rem; color:var(--text-muted);">Publishing your first Before/After transformation video and offering 5 free AI audits in the same week. The video demonstrates capability; the audit offer generates real conversations. The combination of proof + low-barrier offer is the fastest path from zero to first discovery call in the current market.*</p></div>
+  </div>
+  <p class="footnote">* All timelines and success metrics are estimates based on practitioner experiences. Individual results vary based on niche selection, content quality, network size, and time invested.</p>
+</section>
+
+<section id="glossary" style="border-top:1px solid var(--border); padding: 3rem 0 2rem;">
+  <div class="section-header">
+    <span class="section-number">A–Z</span>
+    <div>
+      <div class="section-title">AI Agency Glossary</div>
+      <div class="section-sub">Essential terminology for communicating credibly with clients and peers</div>
+    </div>
+  </div>
+  <div class="grid-3">
+    <div class="card"><h4>AI Agent</h4><p style="font-size:0.82rem; color:var(--text-muted);">An AI system that can perceive its environment, make decisions, and take autonomous actions across multiple steps to complete a goal — without requiring a human to direct each step.</p></div>
+    <div class="card"><h4>RAG (Retrieval-Augmented Generation)</h4><p style="font-size:0.82rem; color:var(--text-muted);">A technique that enhances LLM responses by retrieving relevant information from a knowledge base before generating a response. Used to build chatbots that answer accurately from company-specific documents.</p></div>
+    <div class="card"><h4>LLM (Large Language Model)</h4><p style="font-size:0.82rem; color:var(--text-muted);">A deep learning model trained on vast text data that can understand and generate human language. The underlying technology behind Claude, GPT-4, and Gemini.</p></div>
+    <div class="card"><h4>Prompt Engineering</h4><p style="font-size:0.82rem; color:var(--text-muted);">The craft of writing instructions (prompts) that reliably produce high-quality, consistent outputs from an LLM. A core technical skill for AI agency practitioners.</p></div>
+    <div class="card"><h4>Workflow Automation</h4><p style="font-size:0.82rem; color:var(--text-muted);">Using tools like Make.com, Zapier, or n8n to connect apps and automate multi-step tasks that previously required human attention. The most common deliverable type for AI agencies serving SMBs.</p></div>
+    <div class="card"><h4>API (Application Programming Interface)</h4><p style="font-size:0.82rem; color:var(--text-muted);">A programmatic interface that lets software systems communicate. "Using the Claude API" means building applications that call Anthropic's AI models directly, rather than using the chat interface.</p></div>
+    <div class="card"><h4>MRR (Monthly Recurring Revenue)</h4><p style="font-size:0.82rem; color:var(--text-muted);">The total predictable monthly revenue from retainer clients. The most important financial metric for an agency. Target: $10K MRR within 12 months as a solo agency founder.</p></div>
+    <div class="card"><h4>Discovery Call</h4><p style="font-size:0.82rem; color:var(--text-muted);">An initial 20–30 minute conversation with a potential client to diagnose their problem, quantify its business impact, and determine whether your services are a fit. Not a sales pitch — a diagnostic conversation.</p></div>
+    <div class="card"><h4>Spec Work</h4><p style="font-size:0.82rem; color:var(--text-muted);">Portfolio pieces built for hypothetical clients (not paid engagements) to demonstrate capability. Controversial in traditional agencies but widely accepted and strategically important for new AI agencies with no client history.</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>AI Agency Portfolio Guide &mdash; <span>Built for Practitioners, Not Theorists</span></p>
+  <p style="margin-top:0.4rem; opacity:0.5;">2025 Edition &mdash; Verify all statistics and tool pricing against current primary sources before external use.</p>
+</footer>
+
+</body>
+</html>
+
